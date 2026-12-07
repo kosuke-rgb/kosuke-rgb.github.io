@@ -345,6 +345,15 @@ footer.site-footer a { color: var(--accent); }
     <div class="form-result" id="formResult"></div>
   </section>
 
+  <div class="pr-box">
+    <span class="pr-label">PR</span>
+    <p class="pr-lede">副業・フリーランスの収入や経費が多い人は、会計アプリを使うと、レシートや取引の記録から申告書を作るところまで進められます。スマホからe-Taxで提出できるものもあります。</p>
+    <div class="pr-banner pr-cta-wrap">
+      <a href="https://px.a8.net/svt/ejp?a8mat=4BEET1+BN5876+4JGQ+BX3J6" rel="nofollow" class="pr-cta">自動化でカンタンに書類作成 マネーフォワード クラウド確定申告</a>
+      <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BEET1+BN5876+4JGQ+BX3J6" alt="">
+    </div>
+  </div>
+
   <section>
     <h2>令和8年分（2026年の収入）で変わったこと</h2>
     <div class="ref-table">
@@ -510,6 +519,15 @@ footer.site-footer a { color: var(--accent); }
   boxes.forEach(function (b) { b.addEventListener('change', render); });
   render();
 })();
+</script>
+<script>
+// アフィリエイト広告（A8・楽天）のクリックをGA4に記録（どのページ・どの広告がクリックされたか）
+document.addEventListener('click', function (e) {
+  var a = e.target.closest ? e.target.closest('a[href*="px.a8.net"], a[href*="a.r10.to"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  var m = a.href.match(/a8mat=([^&]+)/);
+  gtag('event', 'pr_click', { ad_id: m ? decodeURIComponent(m[1]) : a.href.replace(/^https?:\/\//, ''), ad_text: a.textContent.trim().slice(0, 80) });
+});
 </script>
 </body>
 </html>

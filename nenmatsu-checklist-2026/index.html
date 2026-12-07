@@ -317,6 +317,14 @@ footer.site-footer a { color: var(--accent); }
     </ul>
   </section>
 
+  <div class="pr-box">
+    <span class="pr-label">PR</span>
+    <p class="pr-lede">上限額が分かったら、あとはお礼の品を選んで寄附するだけです。楽天ふるさと納税なら、楽天市場と同じようにお礼の品を探して、寄附の申し込みから決済までまとめて済ませられます（カード決済なら年末でも決済が終わりやすい方法です）。</p>
+    <div class="pr-banner pr-cta-wrap">
+      <a href="https://a.r10.to/hg49bK" target="_blank" rel="nofollow noopener" class="pr-cta">楽天ふるさと納税でお礼の品を探す</a>
+    </div>
+  </div>
+
   <section>
     <h2>医療費が多かった人: 支払った日で年が決まる</h2>
     <p>医療費控除は、1月1日〜12月31日に<strong>実際に支払った</strong>医療費で計算します。12月に受診しても、支払いが翌年になれば翌年の医療費です。年の合計が10万円（総所得金額等が200万円未満の人はその5%）を超えそうなら、領収書をまとめておきましょう。健康保険から届く「医療費のお知らせ」は、年の後半の分が載っていないことが多いので、足りない月は領収書をもとに明細書に書きます。</p>
@@ -344,6 +352,15 @@ footer.site-footer a { color: var(--accent); }
     </ul>
     <p>判定は<a href="https://webtools-labs.com/fukugyo-shinkoku-keisan/">副業の確定申告 要否チェッカー</a>、フリマアプリの売上は<a href="https://webtools-labs.com/frima-kakuteishinkoku-checker/">フリマの確定申告 要否チェッカー</a>で確認できます。</p>
   </section>
+
+  <div class="pr-box">
+    <span class="pr-label">PR</span>
+    <p class="pr-lede">収入や経費の記録が多い人は、会計アプリを使うと、銀行・カードの明細を取り込んで申告書を作るところまで進められます。年内に記録をまとめておくと、2月の申告がぐっと楽になります。</p>
+    <div class="pr-banner pr-cta-wrap">
+      <a href="https://px.a8.net/svt/ejp?a8mat=4BEET1+BN5876+4JGQ+BX3J6" rel="nofollow" class="pr-cta">自動化でカンタンに書類作成 マネーフォワード クラウド確定申告</a>
+      <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BEET1+BN5876+4JGQ+BX3J6" alt="">
+    </div>
+  </div>
 
   <section>
     <h2>パート・アルバイト・学生: 年収の壁は「支払われた日」で数える</h2>
@@ -437,5 +454,14 @@ footer.site-footer a { color: var(--accent); }
     <p><a href="https://webtools-labs.com/about/">運営者情報</a> ／ <a href="https://webtools-labs.com/privacy/">プライバシーポリシー</a> ／ <a href="https://webtools-labs.com/contact/">お問い合わせ</a></p>
   </footer>
 </div>
+<script>
+// アフィリエイト広告（A8・楽天）のクリックをGA4に記録（どのページ・どの広告がクリックされたか）
+document.addEventListener('click', function (e) {
+  var a = e.target.closest ? e.target.closest('a[href*="px.a8.net"], a[href*="a.r10.to"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  var m = a.href.match(/a8mat=([^&]+)/);
+  gtag('event', 'pr_click', { ad_id: m ? decodeURIComponent(m[1]) : a.href.replace(/^https?:\/\//, ''), ad_text: a.textContent.trim().slice(0, 80) });
+});
+</script>
 </body>
 </html>
