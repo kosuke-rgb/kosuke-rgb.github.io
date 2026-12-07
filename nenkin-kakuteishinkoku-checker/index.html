@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>年金受給者は確定申告が必要？不要？還付チェッカー【令和8年分・2027年申告】400万円以下でも戻るケース</title>
+<meta name="description" content="公的年金の源泉徴収票の金額と医療費・保険料などを入れるだけで、確定申告不要制度（年金400万円以下・ほかの所得20万円以下）の対象かどうかと、申告すると所得税がいくら戻るかの目安が分かる無料ツール。65歳以上・65歳未満、パート収入との組み合わせに対応。令和8年分（2027年2〜3月申告）の基礎控除104万円で計算します。">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://webtools-labs.com/nenkin-kakuteishinkoku-checker/">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2370765779014113" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NKK5TXCQEK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NKK5TXCQEK');
+</script>
+<script>
+(function () {
+  var fired = false;
+  function fireOnce() {
+    if (fired) return;
+    fired = true;
+    if (typeof gtag === 'function') gtag('event', 'tool_used', { tool_name: document.title });
+  }
+  document.addEventListener('input', fireOnce, true);
+  document.addEventListener('change', fireOnce, true);
+})();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230f766e'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='white' font-family='sans-serif'%3E%EF%BF%A5%3C/text%3E%3C/svg%3E">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="webtools-labs">
+<meta property="og:title" content="年金受給者は確定申告が必要？不要？還付チェッカー【令和8年分・2027年申告】400万円以下でも戻るケース">
+<meta property="og:description" content="年金の源泉徴収票の金額と医療費などから、確定申告が必要か・申告すると税金がいくら戻るかの目安が分かります（令和8年分）。">
+<meta property="og:url" content="https://webtools-labs.com/nenkin-kakuteishinkoku-checker/">
+<meta property="og:image" content="https://webtools-labs.com/og-image.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="年金受給者の確定申告 要否・還付チェッカー【令和8年分】">
+<meta name="twitter:description" content="年金400万円以下でも、医療費控除などで税金が戻るかを確認できる無料ツール。">
+<meta name="twitter:image" content="https://webtools-labs.com/og-image.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "年金受給者の確定申告 要否・還付チェッカー",
+  "url": "https://webtools-labs.com/nenkin-kakuteishinkoku-checker/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "description": "公的年金の源泉徴収票の金額と医療費・保険料などを入れるだけで、確定申告不要制度（年金400万円以下・ほかの所得20万円以下）の対象かどうかと、申告すると所得税がいくら戻るかの目安が分かる無料ツール。65歳以上・65歳未満、パート収入との組み合わせに対応。令和8年分（2027年2〜3月申告）の基礎控除104万円で計算します。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY"
+  },
+  "inLanguage": "ja"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "年金受給者は確定申告をしなくていいのですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "公的年金等の収入が400万円以下で、年金以外の所得（パートの給与所得・副業など）が20万円以下なら、「確定申告不要制度」により所得税の確定申告をしなくてもかまいません。ただし、これは「しなくてもよい」という制度で、医療費控除などを受けて税金を取り戻すための申告（還付申告）はできます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "確定申告不要でも申告したほうが得なのはどんな人ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "年金から天引きされる所得税は、扶養親族等申告書に書いた控除（基礎控除・配偶者控除・扶養控除と、年金から天引きされた社会保険料など）だけで計算されています。医療費控除、生命保険料控除、地震保険料控除、自分で納めた国民健康保険料・後期高齢者医療保険料・介護保険料などは反映されていないため、これらがある人は申告すると税金が戻ることがあります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "還付申告はいつまでできますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "還付を受けるための申告は、対象の年の翌年1月1日から5年間できます。令和8年分なら2027年1月から提出できます。納める税金がある人の確定申告の期間は、令和8年分は2027年2月16日（火）から3月15日（月）までです。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "確定申告をしない場合、住民税はどうなりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "所得税の確定申告が不要でも、年金以外に所得がある人（20万円以下の副業収入など）や、医療費控除などを住民税に反映させたい人は、お住まいの市区町村に住民税の申告が必要な場合があります。確定申告をすれば、その内容は市区町村に送られるため住民税の申告は不要です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "65歳以上と65歳未満で何が違いますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "公的年金等控除の最低額が違います。年金以外の所得が1,000万円以下の場合、65歳以上は年金収入330万円未満まで110万円、65歳未満は130万円未満まで60万円が差し引かれます。年齢は、その年の12月31日時点で判定します（令和8年分なら昭和37年1月1日以前生まれが65歳以上）。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "年金とパートの給与の両方がある場合は？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "給与所得（給与所得控除後の金額）が20万円を超えると、確定申告不要制度の対象外になります。給与所得と年金の雑所得の両方がある人には、最大10万円の所得金額調整控除が適用されます。本ツールでは両方を入力すると自動で計算します。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://webtools-labs.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "年金受給者の確定申告 要否・還付チェッカー",
+      "item": "https://webtools-labs.com/nenkin-kakuteishinkoku-checker/"
+    }
+  ]
+}
+</script>
+<style>
+:root {
+  --bg: #ffffff;
+  --surface-2: #f7f7f7;
+  --ink: #1a1a1a;
+  --muted: #767676;
+  --line: #e3e3e3;
+  --accent: #0f766e;
+  --best-bg: #f0f8f6;
+  --warn-bg: #fff7ed;
+  --warn-ink: #9a5b00;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+.page { max-width: 720px; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+header.masthead { margin-bottom: 1.5rem; }
+h1 {
+  font-weight: 700;
+  font-size: clamp(1.4rem, 4.5vw, 1.7rem);
+  margin: 0 0 0.7rem;
+  letter-spacing: 0.01em;
+}
+p.lede { color: var(--muted); margin: 0; max-width: 60ch; font-size: 0.95rem; }
+.updated-note { display: block; margin-top: 0.9rem; font-size: 0.78rem; color: var(--muted); }
+
+.notice-box {
+  background: var(--warn-bg); color: var(--warn-ink); border-radius: 8px;
+  padding: 0.9rem 1.1rem; font-size: 0.85rem; margin-bottom: 2rem;
+}
+
+section { margin-bottom: 2.5rem; }
+h2 { font-size: 1.05rem; font-weight: 700; margin: 0 0 1rem; }
+
+.field-row { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem; }
+.field { flex: 1; min-width: 160px; }
+.field label { display: block; font-size: 0.83rem; color: var(--muted); margin-bottom: 0.35rem; }
+.field input[type="number"], .field select {
+  width: 100%; font-variant-numeric: tabular-nums; font-size: 1.05rem; font-family: inherit;
+  padding: 0.55rem 0.7rem; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--bg); color: var(--ink);
+}
+.field input:focus, .field select:focus { outline: none; border-color: var(--accent); }
+.field-hint { font-size: 0.76rem; color: var(--muted); margin-top: 0.3rem; }
+
+.summary-cards { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; }
+.summary-card {
+  flex: 1; min-width: 180px; background: var(--best-bg); border-radius: 10px;
+  padding: 1rem 1.2rem;
+}
+.summary-card .label { font-size: 0.8rem; color: var(--muted); margin-bottom: 0.3rem; }
+.summary-card .value { font-size: 1.4rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.summary-card .sub { font-size: 0.78rem; color: var(--muted); margin-top: 0.2rem; }
+
+table.compare { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+table.compare th, table.compare td {
+  padding: 0.55rem 0.5rem; text-align: right; border-bottom: 1px solid var(--line); vertical-align: top;
+}
+table.compare th:first-child, table.compare td:first-child { text-align: left; }
+table.compare thead th { color: var(--muted); font-weight: 500; font-size: 0.78rem; }
+table.compare td.num { font-variant-numeric: tabular-nums; }
+tr.best td { font-weight: 700; }
+tr.best { background: var(--best-bg); }
+tr.na td { color: var(--muted); }
+
+.ref-table { overflow-x: auto; }
+.ref-table table { width: 100%; border-collapse: collapse; font-size: 0.86rem; min-width: 0; }
+.ref-table th, .ref-table td { padding: 0.5rem 0.5rem; border-bottom: 1px solid var(--line); text-align: left; }
+.ref-table td.num { font-variant-numeric: tabular-nums; text-align: right; }
+
+.disclaimer { font-size: 0.78rem; color: var(--muted); margin-top: 1rem; }
+
+.share-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.1rem; }
+.share-btn {
+  display: inline-flex; align-items: center; padding: 0.5rem 1rem; border-radius: 999px;
+  color: #fff; text-decoration: none; font-size: 0.82rem; font-weight: 700;
+}
+.share-btn:hover { opacity: 0.85; }
+.share-x { background: #000; }
+.share-line { background: #06c755; }
+.share-fb { background: #1877f2; }
+.share-hatena { background: #00a4de; }
+
+.ad-slot { margin: 2.5rem 0; text-align: center; min-height: 100px; }
+
+.pr-box {
+  border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px;
+  padding: 1.2rem 1.3rem; margin: 2.5rem 0; background: var(--best-bg);
+}
+.pr-box .pr-label {
+  display: inline-flex; align-items: center; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em;
+  color: #fff; background: var(--accent); border-radius: 999px;
+  padding: 0.2rem 0.7rem; margin-bottom: 0.8rem;
+}
+.pr-box p.pr-lede { color: var(--ink); font-size: 0.92rem; margin: 0 0 1rem; max-width: none; line-height: 1.7; }
+.pr-box .pr-banner { text-align: center; }
+.pr-box .pr-banner img { max-width: 100%; height: auto; }  /* 広告バナー（幅320px）がスマホで画面からはみ出さないように */
+.pr-box .pr-cta {
+  display: inline-block; background: var(--accent); color: #fff; font-weight: 700;
+  font-size: 0.85rem; padding: 0.6rem 1.3rem; border-radius: 999px; text-decoration: none;
+}
+.pr-box .pr-cta:hover { opacity: 0.85; }
+
+.contact-box textarea {
+  width: 100%; min-height: 6rem; font-family: inherit; font-size: 0.92rem;
+  padding: 0.7rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink);
+  resize: vertical; margin-bottom: 0.6rem;
+}
+.contact-box input[type="email"] {
+  width: 100%; font-family: inherit; font-size: 0.92rem;
+  padding: 0.6rem 0.7rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink);
+  margin-bottom: 0.6rem;
+}
+.contact-box textarea:focus, .contact-box input:focus { outline: none; border-color: var(--accent); }
+.contact-box button {
+  font-family: inherit; font-weight: 700; font-size: 0.9rem; padding: 0.6rem 1.4rem;
+  border: none; border-radius: 6px; background: var(--accent); color: #fff; cursor: pointer;
+}
+.contact-box button:disabled { opacity: 0.5; cursor: not-allowed; }
+.contact-status { font-size: 0.85rem; margin-top: 0.6rem; }
+.contact-status.ok { color: var(--accent); }
+.contact-status.err { color: #b91c1c; }
+
+footer.site-footer {
+  margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line);
+  font-size: 0.78rem; color: var(--muted);
+}
+footer.site-footer p { margin: 0 0 0.5rem; }
+footer.site-footer a { color: var(--accent); }
+
+.faq-item { border-bottom: 1px solid var(--line); padding: 0.9rem 0; }
+.faq-item:last-child { border-bottom: none; }
+.faq-item summary {
+  cursor: pointer; font-weight: 700; font-size: 0.92rem; list-style: none;
+  position: relative; padding-right: 1.6rem;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: '+'; position: absolute; right: 0; top: 0; color: var(--accent); font-weight: 700; font-size: 1.1rem;
+}
+.faq-item[open] summary::after { content: '−'; }
+.faq-item p { margin: 0.7rem 0 0; color: var(--muted); font-size: 0.88rem; }
+.breadcrumb { font-size: 0.78rem; color: var(--muted); margin-bottom: 1.1rem; }
+.breadcrumb a { color: var(--accent); text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.related-tools { border: 1px solid var(--line); border-radius: 10px; padding: 1.3rem 1.4rem; margin: 2.5rem 0; }
+.related-tools h2 { margin: 0 0 0.9rem; }
+.related-tools ul { list-style: none; margin: 0; padding: 0; }
+.related-tools li { padding: 0.7rem 0; border-top: 1px solid var(--line); }
+.related-tools li:first-child { border-top: none; }
+.related-tools a { color: var(--accent); font-weight: 700; text-decoration: none; }
+.related-tools a:hover { text-decoration: underline; }
+.related-tools li p { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.85rem; }
+/* スマホで表が画面からはみ出さないように（2026-11-17） */
+@media (max-width: 600px) {
+  .ref-table table { font-size: 0.8rem; }
+  .ref-table th, .ref-table td { padding: 0.45rem 0.3rem; }
+  .ref-table th, .ref-table td:first-child { white-space: normal; }
+  .ref-table td.nw { white-space: nowrap; }
+  .ref-table th:first-child, .ref-table td:first-child { min-width: 5em; position: sticky; left: 0; z-index: 1; background: var(--bg); box-shadow: 1px 0 0 var(--line); }
+  .ref-table tr.best td:first-child, .ref-table tr.total td:first-child, .ref-table tr.next td:first-child, .ref-table tr.highlight td:first-child { background: var(--best-bg, var(--bg)); }
+}
+/* スマホでは横長の早見表をカード表示に（2026-11-23） */
+@media (max-width: 600px) {
+  .ref-table table.stack, .ref-table table.stack tbody, .ref-table table.stack tr, .ref-table table.stack td { display: block; width: auto; }
+  .ref-table table.stack thead { display: none; }
+  .ref-table table.stack tr { border: 1px solid var(--line); border-radius: 8px; margin: 0 0 0.6rem; padding: 0.35rem 0.7rem; }
+  .ref-table table.stack td { display: flex; justify-content: space-between; align-items: baseline; gap: 0.8rem; border: 0; padding: 0.22rem 0; text-align: right; position: static; box-shadow: none; min-width: 0; background: none; font-size: 0.86rem; white-space: normal; }
+  .ref-table table.stack td > span { text-align: right; white-space: nowrap; }
+  .ref-table table.stack td::before { content: attr(data-label); color: var(--muted); text-align: left; font-weight: 400; flex: 1 1 auto; }
+  .ref-table table.stack td:first-child { display: block; text-align: left; font-weight: 700; border-bottom: 1px solid var(--line); padding-bottom: 0.35rem; margin-bottom: 0.2rem; }
+  .ref-table table.stack td:first-child::before { content: none; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <nav class="breadcrumb" aria-label="パンくずリスト"><a href="https://webtools-labs.com/">ホーム</a> / 年金受給者の確定申告 要否・還付チェッカー</nav>
+  <header class="masthead">
+    <h1>年金受給者の確定申告 要否・還付チェッカー【令和8年分】</h1>
+    <p class="lede">公的年金の源泉徴収票の金額と、医療費や保険料などを入れるだけで、「確定申告をしなくていいか」と「申告すると所得税がいくら戻るか」の目安が分かります。年金が400万円以下で申告が不要な人でも、医療費控除などで税金が戻ることがあります。</p>
+    <span class="updated-note">計算式 最終確認日: 2026年12月7日（公的年金等控除：国税庁 No.1600〔令和8年4月1日現在法令等〕／基礎控除 合計所得489万円以下は104万円）</span>
+  </header>
+
+  <div class="notice-box">
+    ⚠️ 本ツールは国税庁の<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1600.htm" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">公的年金等の課税関係（No.1600）</a>・<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1199.htm" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">基礎控除</a>・<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">所得税の税率</a>にもとづく概算です。寡婦控除・障害者控除・同居老親の加算・住民税は計算に含めていません。入力した金額はどこにも送信・保存されません。最終的な判断は税務署にご確認ください。
+  </div>
+
+  <section>
+    <h2>年金の源泉徴収票の金額を入れて確認</h2>
+    <div class="field-row">
+      <div class="field">
+        <label for="pension">公的年金の収入（円）</label>
+        <input type="number" id="pension" min="0" step="10000" value="3000000">
+        <div class="field-hint">公的年金等の源泉徴収票の「支払金額」。複数あれば合計</div>
+      </div>
+      <div class="field">
+        <label for="over65">年齢（2026年12月31日時点）</label>
+        <select id="over65">
+          <option value="1" selected>65歳以上（昭和37年1月1日以前生まれ）</option>
+          <option value="0">65歳未満</option>
+        </select>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="withheld">源泉徴収税額（円）</label>
+        <input type="number" id="withheld" min="0" step="1" value="31100">
+        <div class="field-hint">源泉徴収票の「源泉徴収税額」。パートの給与の分もあれば合計</div>
+      </div>
+      <div class="field">
+        <label for="socialW">年金から天引きされた社会保険料（円）</label>
+        <input type="number" id="socialW" min="0" step="1" value="250000">
+        <div class="field-hint">源泉徴収票の「社会保険料の金額」（介護保険料など）</div>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="socialO">自分で納めた社会保険料（円）</label>
+        <input type="number" id="socialO" min="0" step="1000" value="0">
+        <div class="field-hint">口座振替・納付書で払った国民健康保険料・後期高齢者医療保険料など</div>
+      </div>
+      <div class="field">
+        <label for="medical">医療費（保険金などで補填された分を引いた額・円）</label>
+        <input type="number" id="medical" min="0" step="1000" value="250000">
+        <div class="field-hint">家族の分も合計。10万円（所得が少ない人は所得の5%）を超えた分が控除</div>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="life">生命保険料控除の額（円・最大12万円）</label>
+        <input type="number" id="life" min="0" max="120000" step="1000" value="40000">
+        <div class="field-hint">控除証明書の保険料から計算した控除額。<a href="https://webtools-labs.com/seimei-hoken-koujo-keisan/">計算ツール</a></div>
+      </div>
+      <div class="field">
+        <label for="quake">地震保険料控除の額（円・最大5万円）</label>
+        <input type="number" id="quake" min="0" max="50000" step="1000" value="0">
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="salary">パート・アルバイトの給与収入（円）</label>
+        <input type="number" id="salary" min="0" step="10000" value="0">
+        <div class="field-hint">給与の源泉徴収票の「支払金額」。なければ0</div>
+      </div>
+      <div class="field">
+        <label for="other">その他の所得（円）</label>
+        <input type="number" id="other" min="0" step="1000" value="0">
+        <div class="field-hint">副業・個人年金などの所得（収入から経費を引いた額）</div>
+      </div>
+    </div>
+    <label class="check-row"><input type="checkbox" id="spouse"><span>配偶者控除の対象になる配偶者がいる（配偶者の合計所得62万円以下。年金だけの65歳以上なら年金収入172万円以下が目安）</span></label>
+    <label class="check-row"><input type="checkbox" id="elderSpouse"><span>その配偶者が70歳以上（昭和32年1月1日以前生まれ）</span></label>
+    <div class="field-row">
+      <div class="field">
+        <label for="dep">扶養親族（16〜69歳・人）</label>
+        <input type="number" id="dep" min="0" max="10" step="1" value="0">
+      </div>
+      <div class="field">
+        <label for="elderDep">70歳以上の扶養親族（人）</label>
+        <input type="number" id="elderDep" min="0" max="10" step="1" value="0">
+      </div>
+    </div>
+
+    <div class="summary-cards" id="summaryCards"></div>
+    <p class="notice-box" id="checkNote" style="display:none"></p>
+
+    <div style="overflow-x:auto">
+      <table class="compare">
+        <thead><tr><th>計算の流れ</th><th class="num">金額</th></tr></thead>
+        <tbody id="resultBody"></tbody>
+      </table>
+    </div>
+    <p class="disclaimer">所得税は復興特別所得税（2.1%）を含みます。還付額は「源泉徴収税額 − 計算上の年税額」の目安で、実際の申告書では100円未満の端数処理などで数十円〜数百円ずれることがあります。19〜22歳の特定扶養親族・23歳以上の同居老親などの加算は含めていません。</p>
+    <div class="share-row" id="shareRow">
+      <a class="share-btn share-x" id="shareX" href="#" target="_blank" rel="noopener">𝕏でシェア</a>
+      <a class="share-btn share-line" id="shareLine" href="#" target="_blank" rel="noopener">LINEで送る</a>
+      <a class="share-btn share-hatena" id="shareHatena" href="#" target="_blank" rel="noopener">はてブする</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>年金受給者の「確定申告不要制度」とは</h2>
+    <p>次の2つの条件を両方満たす人は、所得税の確定申告をしなくてもかまいません（所得税法第121条第3項）。</p>
+    <ul>
+      <li><strong>公的年金等の収入金額の合計が400万円以下</strong>（すべて源泉徴収の対象になっている年金であること）</li>
+      <li><strong>公的年金等に係る雑所得以外の所得金額が20万円以下</strong>（パートの給与所得、副業の所得、個人年金の雑所得など）</li>
+    </ul>
+    <p>ただし、これは「申告しなくてもよい」という制度です。<strong>年金から天引きされている所得税は、医療費控除や生命保険料控除などを反映していない</strong>ため、これらがある人は申告すると税金が戻ってくることがあります（還付申告）。外国の法令にもとづく年金など、源泉徴収されない年金を受け取っている人は、この制度の対象外です。</p>
+  </section>
+
+  <section>
+    <h2>申告すると税金が戻りやすい人</h2>
+    <p>年金の源泉徴収は、毎年提出する「扶養親族等申告書」の内容（基礎控除・配偶者控除・扶養控除）と、年金から天引きされた社会保険料だけで計算されています。次のような人は、申告すると源泉徴収税額の一部または全部が戻る可能性があります。</p>
+    <div class="ref-table">
+      <table>
+        <thead><tr><th>こんな人</th><th>使える控除</th></tr></thead>
+        <tbody>
+          <tr><td>通院・入院・薬代などで1年間に10万円以上払った（家族分を含む）</td><td>医療費控除</td></tr>
+          <tr><td>国民健康保険料・後期高齢者医療保険料を口座振替や納付書で払った</td><td>社会保険料控除（天引き分以外）</td></tr>
+          <tr><td>生命保険・医療保険・個人年金保険の保険料を払っている</td><td>生命保険料控除</td></tr>
+          <tr><td>地震保険料を払っている</td><td>地震保険料控除</td></tr>
+          <tr><td>扶養親族等申告書を出していない、または内容が変わった（配偶者・扶養家族）</td><td>配偶者控除・扶養控除など</td></tr>
+          <tr><td>ふるさと納税をした（6自治体以上、またはワンストップ特例を出していない）</td><td>寄附金控除</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>年金収入別 所得税の目安（65歳以上・年金のみ・令和8年分）</h2>
+    <p>本ツールと同じ計算方法で、年金から天引きされる社会保険料を年金収入の10%として計算した1年間の所得税（復興特別所得税を含む）の目安です。右端は、医療費を30万円払った場合に医療費控除で減る税金です。</p>
+    <div class="ref-table" style="overflow-x:auto">
+      <table class="stack">
+        <thead><tr><th>年金収入</th><th class="num">所得（雑所得）</th><th class="num">所得税（単身）</th><th class="num">所得税（70歳以上の配偶者あり）</th><th class="num">医療費30万円で減る税金</th></tr></thead>
+        <tbody>
+          <tr><td data-label="年金収入">150万円</td><td class="num" data-label="所得（雑所得）"><span>400,000円</span></td><td class="num" data-label="所得税（単身）"><span>0円</span></td><td class="num" data-label="所得税（70歳以上の配偶者あり）"><span>0円</span></td><td class="num" data-label="医療費30万円で減る税金"><span>—</span></td></tr>
+          <tr><td data-label="年金収入">200万円</td><td class="num" data-label="所得（雑所得）"><span>900,000円</span></td><td class="num" data-label="所得税（単身）"><span>0円</span></td><td class="num" data-label="所得税（70歳以上の配偶者あり）"><span>0円</span></td><td class="num" data-label="医療費30万円で減る税金"><span>—</span></td></tr>
+          <tr><td data-label="年金収入">250万円</td><td class="num" data-label="所得（雑所得）"><span>1,400,000円</span></td><td class="num" data-label="所得税（単身）"><span>約5,615円</span></td><td class="num" data-label="所得税（70歳以上の配偶者あり）"><span>0円</span></td><td class="num" data-label="医療費30万円で減る税金"><span>約5,615円</span></td></tr>
+          <tr><td data-label="年金収入">300万円</td><td class="num" data-label="所得（雑所得）"><span>1,900,000円</span></td><td class="num" data-label="所得税（単身）"><span>約28,588円</span></td><td class="num" data-label="所得税（70歳以上の配偶者あり）"><span>約4,084円</span></td><td class="num" data-label="医療費30万円で減る税金"><span>約10,466円</span></td></tr>
+          <tr><td data-label="年金収入">350万円</td><td class="num" data-label="所得（雑所得）"><span>2,350,000円</span></td><td class="num" data-label="所得税（単身）"><span>約49,008円</span></td><td class="num" data-label="所得税（70歳以上の配偶者あり）"><span>約24,504円</span></td><td class="num" data-label="医療費30万円で減る税金"><span>約10,210円</span></td></tr>
+          <tr><td data-label="年金収入">400万円</td><td class="num" data-label="所得（雑所得）"><span>2,725,000円</span></td><td class="num" data-label="所得税（単身）"><span>約65,599円</span></td><td class="num" data-label="所得税（70歳以上の配偶者あり）"><span>約41,095円</span></td><td class="num" data-label="医療費30万円で減る税金"><span>約10,210円</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="disclaimer">65歳以上で年金収入330万円未満なら、公的年金等控除は110万円です。単身・年金のみ・社会保険料10%の場合、年金収入がおよそ237万円以下なら所得税はかかりません（基礎控除104万円）。所得税がかからない人は、医療費控除などを受けても所得税は戻りません（住民税が下がる場合はあります）。</p>
+  </section>
+
+  <section>
+    <h2>計算例: 65歳以上・年金300万円・医療費25万円の場合</h2>
+    <p>年金300万円（天引きの社会保険料25万円）、医療費25万円、生命保険料控除4万円の人が、源泉徴収票の源泉徴収税額が31,100円だったとします（入力欄の初期値と同じ条件です）。</p>
+    <div class="ref-table">
+      <table>
+        <tbody>
+          <tr><td>公的年金等に係る雑所得</td><td class="num">300万円 − 110万円 ＝ 190万円</td></tr>
+          <tr><td>医療費控除</td><td class="num">25万円 − 9.5万円（所得190万円×5%） ＝ 15.5万円</td></tr>
+          <tr><td>所得控除の合計</td><td class="num">基礎104万＋社会保険25万＋医療費15.5万＋生命保険4万 ＝ 148.5万円</td></tr>
+          <tr><td>課税所得</td><td class="num">190万円 − 148.5万円 ＝ 41.5万円</td></tr>
+          <tr><td>所得税（5%・復興特別所得税込み）</td><td class="num">20,750円 × 1.021 ＝ 約21,200円</td></tr>
+          <tr class="best"><td>戻ってくる税金の目安</td><td class="num">31,100円 − 21,185円 ＝ 約9,900円</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="disclaimer">年金300万円の人は確定申告不要制度の対象ですが、医療費控除と生命保険料控除を受けるために申告すると、約9,900円が戻る計算です。所得が200万円未満の人は、医療費が10万円以下でも「所得の5%」を超えれば医療費控除を受けられます。</p>
+  </section>
+
+  <section>
+    <h2>申告の時期と提出のしかた（令和8年分）</h2>
+    <ul>
+      <li><strong>還付申告（税金を取り戻すだけの申告）</strong>: 2027年1月1日から提出できます。期限は5年後の2031年12月31日までです。</li>
+      <li><strong>確定申告（納める税金がある場合）</strong>: 2027年2月16日（火）〜3月15日（月）。</li>
+      <li><strong>必要なもの</strong>: 公的年金等の源泉徴収票（毎年1月ごろ日本年金機構などから届きます）、医療費の明細、保険料の控除証明書、マイナンバーカードなど。</li>
+      <li><strong>提出方法</strong>: 国税庁の「確定申告書等作成コーナー」でスマホ・パソコンから作成してe-Taxで送るか、印刷して税務署に提出・郵送します。</li>
+    </ul>
+    <p>確定申告をしない場合でも、年金以外に所得がある人や医療費控除を住民税に反映させたい人は、市区町村への住民税の申告が必要になることがあります。</p>
+  </section>
+
+  <section class="related-tools">
+    <h2>あわせて使えるツール</h2>
+    <ul>
+      <li>
+        <a href="https://webtools-labs.com/iryouhi-koujo-keisan/">医療費控除 計算ツール</a>
+        <p>1年間の医療費から、医療費控除の額と所得税・住民税がいくら戻るかの目安が分かります。</p>
+      </li>
+      <li>
+        <a href="https://webtools-labs.com/furusato-nozei-keisan/#nenkin">ふるさと納税 上限額シミュレーター（年金受給者対応）</a>
+        <p>年金収入と年齢から、自己負担2,000円で寄附できる上限額が分かります。</p>
+      </li>
+      <li>
+        <a href="https://webtools-labs.com/seimei-hoken-koujo-keisan/">生命保険料控除 計算ツール</a>
+        <p>控除証明書の保険料から、生命保険料控除の額が分かります。</p>
+      </li>
+      <li>
+        <a href="https://webtools-labs.com/fukugyo-shinkoku-keisan/">副業の確定申告 要否チェッカー</a>
+        <p>副業の収入・経費から、確定申告が必要かどうかが分かります。</p>
+      </li>
+    </ul>
+  </section>
+
+  <div class="ad-slot">
+    <ins class="adsbygoogle"
+      style="display:block"
+      data-ad-client="ca-pub-2370765779014113"
+      data-ad-slot="3021985784"
+      data-ad-format="auto"
+      data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <section>
+    <h2>よくある質問</h2>
+    <details class="faq-item">
+      <summary>年金受給者は確定申告をしなくていいのですか？</summary>
+      <p>公的年金等の収入が400万円以下で、年金以外の所得（パートの給与所得・副業など）が20万円以下なら、「確定申告不要制度」により所得税の確定申告をしなくてもかまいません。ただし、これは「しなくてもよい」という制度で、医療費控除などを受けて税金を取り戻すための申告（還付申告）はできます。</p>
+    </details>
+    <details class="faq-item">
+      <summary>確定申告不要でも申告したほうが得なのはどんな人ですか？</summary>
+      <p>年金から天引きされる所得税は、扶養親族等申告書に書いた控除（基礎控除・配偶者控除・扶養控除と、年金から天引きされた社会保険料など）だけで計算されています。医療費控除、生命保険料控除、地震保険料控除、自分で納めた国民健康保険料・後期高齢者医療保険料・介護保険料などは反映されていないため、これらがある人は申告すると税金が戻ることがあります。</p>
+    </details>
+    <details class="faq-item">
+      <summary>還付申告はいつまでできますか？</summary>
+      <p>還付を受けるための申告は、対象の年の翌年1月1日から5年間できます。令和8年分なら2027年1月から提出できます。納める税金がある人の確定申告の期間は、令和8年分は2027年2月16日（火）から3月15日（月）までです。</p>
+    </details>
+    <details class="faq-item">
+      <summary>確定申告をしない場合、住民税はどうなりますか？</summary>
+      <p>所得税の確定申告が不要でも、年金以外に所得がある人（20万円以下の副業収入など）や、医療費控除などを住民税に反映させたい人は、お住まいの市区町村に住民税の申告が必要な場合があります。確定申告をすれば、その内容は市区町村に送られるため住民税の申告は不要です。</p>
+    </details>
+    <details class="faq-item">
+      <summary>65歳以上と65歳未満で何が違いますか？</summary>
+      <p>公的年金等控除の最低額が違います。年金以外の所得が1,000万円以下の場合、65歳以上は年金収入330万円未満まで110万円、65歳未満は130万円未満まで60万円が差し引かれます。年齢は、その年の12月31日時点で判定します（令和8年分なら昭和37年1月1日以前生まれが65歳以上）。</p>
+    </details>
+    <details class="faq-item">
+      <summary>年金とパートの給与の両方がある場合は？</summary>
+      <p>給与所得（給与所得控除後の金額）が20万円を超えると、確定申告不要制度の対象外になります。給与所得と年金の雑所得の両方がある人には、最大10万円の所得金額調整控除が適用されます。本ツールでは両方を入力すると自動で計算します。</p>
+    </details>
+  </section>
+
+  <section class="contact-box">
+    <h2>ご意見・追加してほしい機能</h2>
+    <p class="lede" style="margin-bottom:0.9rem;">気づいたことや、あったら便利な機能があれば教えてください。</p>
+    <form id="contactForm">
+      <input type="email" id="contactEmail" placeholder="返信が必要な場合はメールアドレス（任意）">
+      <textarea id="contactMessage" placeholder="ご意見・ご要望をどうぞ" required></textarea>
+      <button type="submit" id="contactSubmit">送信する</button>
+      <p class="contact-status" id="contactStatus"></p>
+    </form>
+  </section>
+
+  <footer class="site-footer">
+    <p>本ツールは所得税の計算を簡易的に再現した確認用ツールです。寡婦控除・ひとり親控除・障害者控除・同居老親の加算・住宅ローン控除・住民税などは含めていないため、実際の税額と異なる場合があります。</p>
+    <p>当サイトは広告を掲載する場合があります。</p>
+    <p><a href="https://webtools-labs.com/">ツール一覧</a> ／ <a href="https://webtools-labs.com/about/">運営者情報</a> ／ <a href="https://webtools-labs.com/privacy/">プライバシーポリシー</a> ／ <a href="https://webtools-labs.com/contact/">お問い合わせ</a></p>
+  </footer>
+</div>
+
+<script>
+(function () {
+// 年金受給者の所得税（令和8年分）計算コア。ブラウザ版と同じ関数
+function salaryIncome(pay) {
+  if (pay <= 0) return 0;
+  if (pay < 6600000) {
+    if (pay <= 2199999) return Math.max(0, pay - 740000);
+    var a = Math.floor(pay / 4000) * 4000;
+    if (a < 3600000) return Math.floor(a * 0.7 - 80000);
+    return Math.floor(a * 0.8 - 440000);
+  }
+  if (pay <= 8500000) return Math.floor(pay * 0.9 - 1100000);
+  return pay - 1950000;
+}
+function pensionDeduction(p, over65, otherTotal) {
+  var d;
+  if (p < (over65 ? 3300000 : 1300000)) d = over65 ? 1100000 : 600000;
+  else if (p < 4100000) d = p * 0.25 + 275000;
+  else if (p < 7700000) d = p * 0.15 + 685000;
+  else if (p < 10000000) d = p * 0.05 + 1455000;
+  else d = 1955000;
+  if (otherTotal > 20000000) d -= 200000; else if (otherTotal > 10000000) d -= 100000;
+  return Math.round(d);
+}
+function basicDeduction(total) {
+  var t = [[4890000, 1040000], [6550000, 670000], [23500000, 620000], [24000000, 480000], [24500000, 320000], [25000000, 160000]];
+  for (var i = 0; i < t.length; i++) if (total <= t[i][0]) return t[i][1];
+  return 0;
+}
+function incomeTax(taxable) {
+  var t = Math.max(0, Math.floor(taxable / 1000) * 1000);
+  var b = [[1950000, 0.05, 0], [3300000, 0.10, 97500], [6950000, 0.20, 427500], [9000000, 0.23, 636000], [18000000, 0.33, 1536000], [40000000, 0.40, 2796000], [Infinity, 0.45, 4796000]];
+  for (var i = 0; i < b.length; i++) if (t <= b[i][0]) return { taxable: t, tax: Math.max(0, Math.floor(t * b[i][1] - b[i][2] + 1e-6)), rate: b[i][1] };
+}
+function spouseDed(total, elder) {
+  if (total > 10000000) return 0;
+  var i = total <= 9000000 ? 0 : total <= 9500000 ? 1 : 2;
+  return (elder ? [480000, 320000, 160000] : [380000, 260000, 130000])[i];
+}
+// p: pension, over65, salary, other(その他の所得), socialW, socialO, medical, life, quake, spouse, elderSpouse, dep, elderDep, withheld
+function calc(p) {
+  var sal = salaryIncome(p.salary);
+  var otherBase = sal + p.other;
+  var pDed = p.pension > 0 ? pensionDeduction(p.pension, p.over65, otherBase) : 0;
+  var pen = Math.max(0, p.pension - pDed);
+  var adj = (sal > 0 && pen > 0) ? Math.max(0, Math.min(sal, 100000) + Math.min(pen, 100000) - 100000) : 0;
+  var nonPension = Math.max(0, sal - adj) + p.other;
+  var total = nonPension + pen;
+  var medicalDed = Math.min(2000000, Math.max(0, p.medical - Math.min(100000, Math.floor(total * 0.05))));
+  var basic = basicDeduction(total);
+  var social = p.socialW + p.socialO;
+  var sp = p.spouse ? spouseDed(total, p.elderSpouse) : 0;
+  var dedTotal = basic + social + medicalDed + p.life + p.quake + sp + p.dep * 380000 + p.elderDep * 480000;
+  var r = incomeTax(total - dedTotal);
+  var finalTax = Math.floor(r.tax * 1.021 + 1e-6);
+  var exempt = p.pension <= 4000000 && nonPension <= 200000;
+  return { pDed: pDed, pen: pen, adj: adj, nonPension: nonPension, total: total, basic: basic, social: social, medicalDed: medicalDed, sp: sp, dedTotal: dedTotal, taxable: r.taxable, rate: r.rate, tax: r.tax, finalTax: finalTax, exempt: exempt, diff: p.withheld - finalTax };
+}
+
+  function yen(n) { return Math.round(n).toLocaleString('ja-JP') + '円'; }
+  var ids = ['pension', 'over65', 'withheld', 'socialW', 'socialO', 'medical', 'life', 'quake', 'salary', 'other', 'spouse', 'elderSpouse', 'dep', 'elderDep'];
+  var el = {};
+  ids.forEach(function (id) { el[id] = document.getElementById(id); });
+  function num(e, max) { var v = Math.max(0, Math.floor(Number(e.value) || 0)); return max ? Math.min(v, max) : v; }
+
+  function render() {
+    var p = {
+      pension: num(el.pension), over65: el.over65.value === '1', withheld: num(el.withheld),
+      socialW: num(el.socialW), socialO: num(el.socialO), medical: num(el.medical),
+      life: num(el.life, 120000), quake: num(el.quake, 50000), salary: num(el.salary), other: num(el.other),
+      spouse: el.spouse.checked, elderSpouse: el.elderSpouse.checked, dep: num(el.dep, 10), elderDep: num(el.elderDep, 10)
+    };
+    var r = calc(p);
+    var verdict, sub;
+    if (r.exempt) { verdict = '申告不要制度の対象'; sub = '年金400万円以下・ほかの所得20万円以下'; }
+    else if (r.diff < 0) { verdict = '確定申告が必要'; sub = '申告不要制度の対象外で、納める税金があります'; }
+    else { verdict = '申告不要制度の対象外'; sub = (p.pension > 4000000 ? '年金が400万円を超えています' : '年金以外の所得が20万円を超えています'); }
+    var refundLabel = r.diff > 0 ? '申告すると戻る税金（目安）' : (r.diff < 0 ? '追加で納める税金（目安）' : '戻る税金');
+    document.getElementById('summaryCards').innerHTML =
+      '<div class="summary-card"><div class="label">判定</div><div class="value" style="font-size:1.15rem">' + verdict + '</div><div class="sub">' + sub + '</div></div>' +
+      '<div class="summary-card"><div class="label">' + refundLabel + '</div><div class="value">' + yen(Math.abs(r.diff)) + '</div><div class="sub">源泉徴収税額 ' + yen(p.withheld) + ' − 年税額 ' + yen(r.finalTax) + '</div></div>' +
+      '<div class="summary-card"><div class="label">1年間の所得税（年税額）</div><div class="value">' + yen(r.finalTax) + '</div><div class="sub">課税所得 ' + yen(r.taxable) + '・税率' + Math.round(r.rate * 100) + '%</div></div>';
+
+    var msgs = [];
+    if (r.exempt && r.diff > 0) msgs.push('✅ 確定申告はしなくてもかまいませんが、<strong>還付申告をすると約' + yen(r.diff) + '戻る見込み</strong>です。2027年1月から提出できます。');
+    else if (r.exempt && r.diff <= 0) msgs.push('確定申告はしなくてもかまいません。入力した控除では、申告しても所得税はほとんど戻りません。');
+    else if (r.diff < 0) msgs.push('⚠️ 確定申告不要制度の対象外のため、2027年2月16日〜3月15日に確定申告をして約' + yen(-r.diff) + 'を納める必要があります。');
+    else if (r.diff > 0) msgs.push('確定申告不要制度の対象外です。確定申告をすると、約' + yen(r.diff) + 'が戻る見込みです。');
+    if (r.exempt && r.nonPension > 0) msgs.push('年金以外の所得（' + yen(r.nonPension) + '）があるため、確定申告をしない場合は市区町村に<strong>住民税の申告</strong>が必要になることがあります。');
+    if (p.withheld === 0) msgs.push('源泉徴収税額が0円の場合、所得税は戻りません（すでに所得税がかかっていません）。');
+    var note = document.getElementById('checkNote');
+    note.innerHTML = msgs.join('<br>'); note.style.display = msgs.length ? '' : 'none';
+
+    var rows = [['公的年金の収入', p.pension], ['公的年金等控除' + (p.over65 ? '（65歳以上）' : '（65歳未満）'), -r.pDed], ['公的年金等に係る雑所得', r.pen]];
+    if (p.salary > 0 || p.other > 0) rows.push(['年金以外の所得（給与所得・その他）', r.nonPension]);
+    if (r.adj > 0) rows.push(['うち所得金額調整控除', -r.adj]);
+    rows.push(['合計所得金額', r.total], ['基礎控除', -r.basic], ['社会保険料控除', -r.social]);
+    if (r.medicalDed > 0) rows.push(['医療費控除', -r.medicalDed]);
+    if (p.life > 0) rows.push(['生命保険料控除', -Math.min(p.life, 120000)]);
+    if (p.quake > 0) rows.push(['地震保険料控除', -Math.min(p.quake, 50000)]);
+    if (r.sp > 0) rows.push([(p.elderSpouse ? '老人' : '') + '配偶者控除', -r.sp]);
+    if (p.dep > 0 || p.elderDep > 0) rows.push(['扶養控除', -(p.dep * 380000 + p.elderDep * 480000)]);
+    rows.push(['課税所得（1,000円未満切り捨て）', r.taxable], ['所得税（税率' + Math.round(r.rate * 100) + '%）', r.tax], ['年税額（復興特別所得税込み）', r.finalTax], ['源泉徴収税額', p.withheld], [r.diff >= 0 ? '戻る税金の目安' : '納める税金の目安', Math.abs(r.diff)]);
+    document.getElementById('resultBody').innerHTML = rows.map(function (x, i) {
+      return '<tr class="' + (i === rows.length - 1 ? 'best' : '') + '"><td>' + x[0] + '</td><td class="num">' + (x[1] < 0 ? '－' + yen(-x[1]) : yen(x[1])) + '</td></tr>';
+    }).join('');
+
+    var text = '年金受給者の確定申告、必要か・いくら戻るかを確認できるツール';
+    var url = 'https://webtools-labs.com/nenkin-kakuteishinkoku-checker/';
+    document.getElementById('shareX').href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent(url);
+    document.getElementById('shareLine').href = 'https://line.me/R/msg/text/?' + encodeURIComponent(text + '\n' + url);
+    document.getElementById('shareHatena').href = 'https://b.hatena.ne.jp/entry/panel/?url=' + encodeURIComponent(url);
+  }
+  ids.forEach(function (id) { el[id].addEventListener(el[id].tagName === 'SELECT' || el[id].type === 'checkbox' ? 'change' : 'input', render); });
+  render();
+
+  var WEB3FORMS_ACCESS_KEY = '4551c9fd-4327-4bd4-97e0-8b93d85fd077';
+  var contactForm = document.getElementById('contactForm');
+  var contactStatus = document.getElementById('contactStatus');
+  var contactSubmit = document.getElementById('contactSubmit');
+
+  contactForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    contactSubmit.disabled = true;
+    contactStatus.textContent = '送信中...';
+    contactStatus.className = 'contact-status';
+
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        access_key: WEB3FORMS_ACCESS_KEY,
+        subject: '年金の確定申告チェッカーへのお問い合わせ',
+        email: document.getElementById('contactEmail').value || 'noreply@example.com',
+        message: document.getElementById('contactMessage').value
+      })
+    }).then(function (res) { return res.json(); }).then(function (data) {
+      contactSubmit.disabled = false;
+      if (data.success) {
+        contactStatus.textContent = '送信しました。ありがとうございます！';
+        contactStatus.className = 'contact-status ok';
+        contactForm.reset();
+      } else {
+        contactStatus.textContent = '送信に失敗しました。時間をおいて再度お試しください。';
+        contactStatus.className = 'contact-status err';
+      }
+    }).catch(function () {
+      contactSubmit.disabled = false;
+      contactStatus.textContent = '送信に失敗しました。時間をおいて再度お試しください。';
+      contactStatus.className = 'contact-status err';
+    });
+  });
+})();
+</script>
+</body>
+</html>
