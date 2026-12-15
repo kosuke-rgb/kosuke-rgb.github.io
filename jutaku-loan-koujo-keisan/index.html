@@ -1,0 +1,665 @@
+<!doctype html>
+    <html lang="ja">
+    <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>住宅ローン控除 計算ツール【2026年入居】いくら戻る？年末残高×0.7%と住民税の上限まで計算</title>
+    <meta name="description" content="年収と年末のローン残高、住宅の区分を入れるだけで、住宅ローン控除（住宅借入金等特別控除）で所得税・住民税がいくら安くなるかの目安が分かる無料ツール。2026年入居の借入限度額（子育て世帯・若者夫婦世帯の上乗せ含む）、住民税からの控除上限97,500円、引ききれない額まで表示。年収×残高別の早見表つき。">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://webtools-labs.com/jutaku-loan-koujo-keisan/">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2370765779014113" crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NKK5TXCQEK"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-NKK5TXCQEK');
+    </script>
+    <script>
+    (function () {
+    var fired = false;
+    function fireOnce() {
+    if (fired) return;
+    fired = true;
+    if (typeof gtag === 'function') gtag('event', 'tool_used', { tool_name: document.title});
+    }
+    document.addEventListener('input', fireOnce, true);
+    document.addEventListener('change', fireOnce, true);
+    })();
+    </script>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230f766e'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='white' font-family='sans-serif'%3E%EF%BF%A5%3C/text%3E%3C/svg%3E">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="webtools-labs">
+    <meta property="og:title" content="住宅ローン控除 計算ツール">
+    <meta property="og:description" content="年収と年末残高から、住宅ローン控除で実際にいくら戻るかを計算できる無料ツール。">
+    <meta property="og:url" content="https://webtools-labs.com/jutaku-loan-koujo-keisan/">
+    <meta property="og:image" content="https://webtools-labs.com/og-image.png">
+    <meta property="og:locale" content="ja_JP">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="住宅ローン控除 計算ツール">
+    <meta name="twitter:description" content="年収と年末残高から、住宅ローン控除で実際にいくら戻るかを計算できる無料ツール。">
+    <meta name="twitter:image" content="https://webtools-labs.com/og-image.png">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebApplication","name":"住宅ローン控除 計算ツール","url":"https://webtools-labs.com/jutaku-loan-koujo-keisan/","applicationCategory":"FinanceApplication","operatingSystem":"Any","description":"年収と年末のローン残高、住宅の区分を入れるだけで、住宅ローン控除（住宅借入金等特別控除）で所得税・住民税がいくら安くなるかの目安が分かる無料ツール。2026年入居の借入限度額（子育て世帯・若者夫婦世帯の上乗せ含む）、住民税からの控除上限97,500円、引ききれない額まで表示。年収×残高別の早見表つき。","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"inLanguage":"ja"}
+    </script>
+    <script type="application/ld+json">
+    {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "住宅ローン控除はいくら戻ってきますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "年末のローン残高（借入限度額が上限）の0.7%が、その年の控除額です。たとえば残高3,000万円なら年21万円が目安です。ただし、実際に戻る額はその年の所得税額が上限で、引ききれない分は住民税から（所得税の課税総所得金額等の5%・最高97,500円まで）差し引かれます。所得税と住民税を合わせても引ききれない分は、その年で消えてしまいます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2026年（令和8年）に入居する場合の借入限度額は？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "新築・買取再販では、長期優良住宅・低炭素住宅が4,500万円（子育て世帯・若者夫婦世帯は5,000万円）、ZEH水準省エネ住宅が3,500万円（同4,500万円）、省エネ基準適合住宅が2,000万円（同3,000万円）で、いずれも13年間です。省エネ基準を満たさない新築は対象外です。中古住宅は、長期優良・低炭素とZEH水準が3,500万円（同4,500万円）、省エネ基準適合が2,000万円（同3,000万円）で13年間、その他の中古は2,000万円（上乗せなし）で10年間です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "子育て世帯・若者夫婦世帯の上乗せとは何ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "19歳未満の子どもがいる世帯、または夫婦のどちらかが40歳未満の世帯は、借入限度額が上乗せされます。ただし上乗せを使う場合は床面積50㎡以上が必要です（通常は40㎡以上）。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "年収がいくらまでなら住宅ローン控除を受けられますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "合計所得金額が2,000万円以下であることが要件です。給与収入だけなら、年収約2,150万円が目安になります。これを超える年は、その年の控除を受けられません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "住宅ローン控除の手続きはどうすればいいですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "入居した年は、会社員でも確定申告が必要です。2年目以降は、年末調整で控除を受けられます（金融機関から届く年末残高証明書などを勤務先に提出します）。申告を忘れた場合は、5年以内なら還付申告で取り戻せることがあります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "所得税から引ききれない分はどうなりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "住民税から差し引かれます。ただし上限があり、所得税の課税総所得金額等の5%・最高97,500円までです。年収が低めで所得税額が小さい人や、借入額が大きい人は、控除額の一部を使いきれないことがあります。本ツールでは「引ききれない額」も表示しています。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "共働きで夫婦それぞれが借りている場合は？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "夫婦それぞれが借入者（連帯債務など）であれば、それぞれの年末残高と所得に応じて控除を受けられます。本ツールは1人分の計算なので、2人分を別々に計算して合計してください。"
+      }
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://webtools-labs.com/"},{"@type":"ListItem","position":2,"name":"住宅ローン控除 計算ツール"}]}
+    </script>
+    <style>
+:root {
+  --bg: #ffffff;
+  --surface-2: #f7f7f7;
+  --ink: #1a1a1a;
+  --muted: #767676;
+  --line: #e3e3e3;
+  --accent: #0f766e;
+  --best-bg: #f0f8f6;
+  --warn-bg: #fff7ed;
+  --warn-ink: #9a5b00;
+  --bad-bg: #fef2f2;
+  --bad-ink: #b91c1c;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+.page { max-width: 720px; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+header.masthead { margin-bottom: 1.5rem; }
+h1 {
+  font-weight: 700;
+  font-size: clamp(1.4rem, 4.5vw, 1.7rem);
+  margin: 0 0 0.7rem;
+  letter-spacing: 0.01em;
+}
+p.lede { color: var(--muted); margin: 0; max-width: 60ch; font-size: 0.95rem; }
+.updated-note { display: block; margin-top: 0.9rem; font-size: 0.78rem; color: var(--muted); }
+
+.notice-box {
+  background: var(--warn-bg); color: var(--warn-ink); border-radius: 8px;
+  padding: 0.9rem 1.1rem; font-size: 0.85rem; margin-bottom: 2rem;
+}
+
+section { margin-bottom: 2.5rem; }
+h2 { font-size: 1.05rem; font-weight: 700; margin: 0 0 1rem; }
+
+.field-row { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem; }
+.field { flex: 1; min-width: 160px; }
+.field label { display: block; font-size: 0.83rem; color: var(--muted); margin-bottom: 0.35rem; }
+.check-row { display: flex; align-items: flex-start; gap: 0.5rem; font-size: 0.9rem; margin: 0 0 1.25rem; }
+.check-row input { width: 1.1rem; height: 1.1rem; margin-top: 0.25rem; accent-color: var(--accent); }
+.field-group { font-size: 0.85rem; font-weight: 700; margin: 0.4rem 0 0.5rem; }
+.field input[type="number"], .field select {
+  width: 100%; font-variant-numeric: tabular-nums; font-size: 1.05rem; font-family: inherit;
+  padding: 0.55rem 0.7rem; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--bg); color: var(--ink);
+}
+.field input:focus, .field select:focus { outline: none; border-color: var(--accent); }
+
+.status-box { border-radius: 10px; padding: 1rem 1.2rem; margin-bottom: 1.25rem; font-size: 0.92rem; }
+.status-box.ok { background: var(--best-bg); color: var(--ink); }
+.status-box.bad { background: var(--bad-bg); color: var(--bad-ink); }
+.status-box strong { font-size: 1.1rem; }
+
+.summary-cards { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; }
+.summary-card {
+  flex: 1; min-width: 180px; background: var(--surface-2); border-radius: 10px;
+  padding: 1rem 1.2rem;
+}
+.summary-card .label { font-size: 0.8rem; color: var(--muted); margin-bottom: 0.3rem; }
+.summary-card .value { font-size: 1.4rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.summary-card .sub { font-size: 0.78rem; color: var(--muted); margin-top: 0.2rem; }
+
+table.compare { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+table.compare th, table.compare td {
+  padding: 0.55rem 0.5rem; text-align: right; border-bottom: 1px solid var(--line); vertical-align: top;
+}
+table.compare th:first-child, table.compare td:first-child { text-align: left; }
+table.compare thead th { color: var(--muted); font-weight: 500; font-size: 0.78rem; }
+table.compare td.num { font-variant-numeric: tabular-nums; }
+tr.total td { font-weight: 700; }
+tr.total { background: var(--best-bg); }
+
+.ref-table { overflow-x: auto; }
+.ref-table table { width: 100%; border-collapse: collapse; font-size: 0.86rem; min-width: 0; }
+.ref-table th, .ref-table td { padding: 0.5rem 0.5rem; border-bottom: 1px solid var(--line); text-align: left; }
+.ref-table td.num { font-variant-numeric: tabular-nums; text-align: right; }
+.ref-table tr.highlight td { background: var(--best-bg); font-weight: 700; }
+.ref-table-scroll { max-height: 420px; overflow-y: auto; }
+
+.disclaimer { font-size: 0.78rem; color: var(--muted); margin-top: 1rem; }
+
+.share-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.1rem; }
+.share-btn {
+  display: inline-flex; align-items: center; padding: 0.5rem 1rem; border-radius: 999px;
+  color: #fff; text-decoration: none; font-size: 0.82rem; font-weight: 700;
+}
+.share-btn:hover { opacity: 0.85; }
+.share-x { background: #000; }
+.share-line { background: #06c755; }
+.share-fb { background: #1877f2; }
+.share-hatena { background: #00a4de; }
+
+.ad-slot { margin: 2.5rem 0; text-align: center; min-height: 100px; }
+
+.pr-box {
+  border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px;
+  padding: 1.2rem 1.3rem; margin: 2.5rem 0; background: var(--best-bg);
+}
+.pr-box .pr-label {
+  display: inline-flex; align-items: center; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em;
+  color: #fff; background: var(--accent); border-radius: 999px;
+  padding: 0.2rem 0.7rem; margin-bottom: 0.8rem;
+}
+.pr-box p.pr-lede { color: var(--ink); font-size: 0.92rem; margin: 0 0 1rem; max-width: none; line-height: 1.7; }
+.pr-box .pr-banner { text-align: center; }
+.pr-box .pr-banner img { max-width: 100%; height: auto; }  /* 広告バナー（幅320px）がスマホで画面からはみ出さないように */
+.pr-box .pr-cta {
+  display: inline-block; background: var(--accent); color: #fff; font-weight: 700;
+  font-size: 0.85rem; padding: 0.6rem 1.3rem; border-radius: 999px; text-decoration: none;
+}
+.pr-box .pr-cta-wrap { text-align: center; margin: 0.9rem 0 0; }
+.pr-box .pr-cta-wrap .pr-cta { font-size: 0.95rem; padding: 0.75rem 1.6rem; box-shadow: 0 2px 6px rgba(0,0,0,0.12); }
+.pr-box .pr-cta:hover { opacity: 0.85; }
+
+.contact-box textarea {
+  width: 100%; min-height: 6rem; font-family: inherit; font-size: 0.92rem;
+  padding: 0.7rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink);
+  resize: vertical; margin-bottom: 0.6rem;
+}
+.contact-box input[type="email"] {
+  width: 100%; font-family: inherit; font-size: 0.92rem;
+  padding: 0.6rem 0.7rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink);
+  margin-bottom: 0.6rem;
+}
+.contact-box textarea:focus, .contact-box input:focus { outline: none; border-color: var(--accent); }
+.contact-box button {
+  font-family: inherit; font-weight: 700; font-size: 0.9rem; padding: 0.6rem 1.4rem;
+  border: none; border-radius: 6px; background: var(--accent); color: #fff; cursor: pointer;
+}
+.contact-box button:disabled { opacity: 0.5; cursor: not-allowed; }
+.contact-status { font-size: 0.85rem; margin-top: 0.6rem; }
+.contact-status.ok { color: var(--accent); }
+.contact-status.err { color: #b91c1c; }
+
+footer.site-footer {
+  margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line);
+  font-size: 0.78rem; color: var(--muted);
+}
+footer.site-footer p { margin: 0 0 0.5rem; }
+footer.site-footer a { color: var(--accent); }
+
+.faq-item { border-bottom: 1px solid var(--line); padding: 0.9rem 0; }
+.faq-item:last-child { border-bottom: none; }
+.faq-item summary {
+  cursor: pointer; font-weight: 700; font-size: 0.92rem; list-style: none;
+  position: relative; padding-right: 1.6rem;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: '+'; position: absolute; right: 0; top: 0; color: var(--accent); font-weight: 700; font-size: 1.1rem;
+}
+.faq-item[open] summary::after { content: '−'; }
+.faq-item p { margin: 0.7rem 0 0; color: var(--muted); font-size: 0.88rem; }
+.breadcrumb { font-size: 0.78rem; color: var(--muted); margin-bottom: 1.1rem; }
+.breadcrumb a { color: var(--accent); text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.related-tools { border: 1px solid var(--line); border-radius: 10px; padding: 1.3rem 1.4rem; margin: 2.5rem 0; }
+.related-tools h2 { margin: 0 0 0.9rem; }
+.related-tools ul { list-style: none; margin: 0; padding: 0; }
+.related-tools li { padding: 0.7rem 0; border-top: 1px solid var(--line); }
+.related-tools li:first-child { border-top: none; }
+.related-tools a { color: var(--accent); font-weight: 700; text-decoration: none; }
+.related-tools a:hover { text-decoration: underline; }
+.related-tools li p { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.85rem; }
+/* スマホで表が画面からはみ出さないように（2026-11-17） */
+@media (max-width: 600px) {
+  .ref-table table { font-size: 0.8rem; }
+  .ref-table th, .ref-table td { padding: 0.45rem 0.3rem; }
+  .ref-table th, .ref-table td:first-child { white-space: normal; }
+  .ref-table td.nw { white-space: nowrap; }
+  .ref-table th:first-child, .ref-table td:first-child { min-width: 5em; position: sticky; left: 0; z-index: 1; background: var(--bg); box-shadow: 1px 0 0 var(--line); }
+  .ref-table tr.best td:first-child, .ref-table tr.total td:first-child, .ref-table tr.next td:first-child, .ref-table tr.highlight td:first-child { background: var(--best-bg, var(--bg)); }
+}
+</style>
+    </head>
+    <body>
+    <div class="page">
+    
+<nav class="breadcrumb" aria-label="パンくずリスト"><a href="https://webtools-labs.com/">ホーム</a> / 住宅ローン控除 計算ツール</nav>
+<header class="masthead">
+<h1>住宅ローン控除 計算ツール</h1>
+<p class="lede">年収と年末のローン残高、住宅の区分を入れるだけで、住宅ローン控除で所得税・住民税がいくら安くなるかの目安が分かります。所得税から引ききれない分が住民税からいくら引けるか、使いきれない額まで表示します。</p>
+<span class="updated-note">制度 最終確認日: 2026年12月15日（国税庁タックスアンサーNo.1211-1・No.1211-3、国土交通省「住宅ローン減税」にもとづく）</span>
+</header>
+
+<div class="notice-box">
+⚠️ 控除額は「年末残高（借入限度額が上限）×0.7%」ですが、実際に戻る額はその年の所得税額＋住民税からの控除上限（最高97,500円）までです。借入額が大きくても、税額が小さいと使いきれない分が出ます。
+</div>
+
+<section>
+<h2>控除額を計算</h2>
+<div class="field-row">
+<div class="field">
+<label for="income">年収（給与の額面・円）</label>
+<input type="number" id="income" min="0" step="100000" value="6000000">
+</div>
+<div class="field">
+<label for="balance">年末のローン残高（円）</label>
+<input type="number" id="balance" min="0" step="100000" value="35000000">
+</div>
+</div>
+<div class="field-row">
+<div class="field">
+<label for="category">住宅の区分（2026年入居）</label>
+<select id="category">
+<option value="new_long" selected>新築・買取再販／長期優良住宅・低炭素住宅</option>
+<option value="new_zeh">新築・買取再販／ZEH水準省エネ住宅</option>
+<option value="new_ene">新築・買取再販／省エネ基準適合住宅</option>
+<option value="new_other">新築・買取再販／その他（省エネ基準を満たさない）</option>
+<option value="used_long">中古／長期優良住宅・低炭素住宅</option>
+<option value="used_zeh">中古／ZEH水準省エネ住宅</option>
+<option value="used_ene">中古／省エネ基準適合住宅</option>
+<option value="used_other">中古／その他</option>
+</select>
+</div>
+<div class="field">
+<label for="other">その他の所得控除（年間・円。iDeCo・生命保険料控除など。任意）</label>
+<input type="number" id="other" min="0" step="10000" value="0">
+</div>
+</div>
+<label class="check-row"><input type="checkbox" id="kosodate"> 子育て世帯（19歳未満の子どもがいる）または若者夫婦世帯（夫婦のどちらかが40歳未満）である</label>
+<label class="check-row"><input type="checkbox" id="spouse"> 配偶者控除の対象になる配偶者がいる（配偶者の年収が136万円以下）</label>
+<p class="disclaimer" style="margin-top:0">社会保険料は年収の15%で概算し、令和8年分の給与所得控除・基礎控除・配偶者控除で課税所得を計算しています。扶養控除などは「その他の所得控除」に入れてください。床面積は40㎡以上（合計所得1,000万円超の人と、子育て上乗せを使う場合は50㎡以上）が要件です。</p>
+
+<div class="summary-cards" id="summaryCards"></div>
+<div style="overflow-x:auto">
+<table class="compare">
+<thead><tr><th>内訳</th><th class="num">金額</th></tr></thead>
+<tbody id="resultBody"></tbody>
+</table>
+</div>
+<p class="disclaimer">控除額は100円未満を切り捨てています。所得税額は速算表による目安で、復興特別所得税（2.1%）は含みません。住民税からの控除上限は「所得税の課税総所得金額等×5%・最高97,500円」で計算しています。実際の税額は、ほかの控除や申告内容で変わります。</p>
+ <div class="share-row" id="shareRow">
+<a class="share-btn share-x" id="shareX" href="#" target="_blank" rel="noopener">𝕏でシェア</a>
+<a class="share-btn share-line" id="shareLine" href="#" target="_blank" rel="noopener">LINEで送る</a>
+<a class="share-btn share-fb" id="shareFb" href="#" target="_blank" rel="noopener">Facebookでシェア</a>
+<a class="share-btn share-hatena" id="shareHatena" href="#" target="_blank" rel="noopener">はてブする</a>
+</div>
+</section>
+
+<section>
+<h2>年収・年末残高別の「実際に戻る額」早見表（新築・長期優良住宅／一般世帯）</h2>
+<p>借入限度額4,500万円の区分で、配偶者控除なし・その他の所得控除なし、社会保険料を年収の15%として、本ツールと同じ計算方法で出した目安です。</p>
+<div class="ref-table" style="overflow-x:auto">
+<table>
+<thead><tr><th>年収</th><th class="num">残高2,000万円</th><th class="num">残高3,000万円</th><th class="num">残高4,000万円</th><th class="num">残高5,000万円</th></tr></thead>
+<tbody>
+ <tr><td>400万円</td><td class="num nw">11.2万円</td><td class="num nw">11.2万円</td><td class="num nw">11.2万円</td><td class="num nw">11.2万円</td></tr>
+ <tr><td>500万円</td><td class="num nw">14.0万円</td><td class="num nw">17.7万円</td><td class="num nw">17.7万円</td><td class="num nw">17.7万円</td></tr>
+ <tr><td>600万円</td><td class="num nw">14.0万円</td><td class="num nw">21.0万円</td><td class="num nw">24.2万円</td><td class="num nw">24.2万円</td></tr>
+ <tr><td>700万円</td><td class="num nw">14.0万円</td><td class="num nw">21.0万円</td><td class="num nw">28.0万円</td><td class="num nw">31.5万円</td></tr>
+ <tr><td>800万円</td><td class="num nw">14.0万円</td><td class="num nw">21.0万円</td><td class="num nw">28.0万円</td><td class="num nw">31.5万円</td></tr>
+ <tr><td>1,000万円</td><td class="num nw">14.0万円</td><td class="num nw">21.0万円</td><td class="num nw">28.0万円</td><td class="num nw">31.5万円</td></tr>
+ </tbody>
+</table>
+</div>
+<p class="disclaimer">残高5,000万円でも借入限度額4,500万円が上限になるため、控除額は年31.5万円が上限です。年収が低いほど、所得税と住民税の上限で使いきれない分が出やすくなります。</p>
+</section>
+
+<section>
+<h2>借入限度額と控除期間（2026年入居）</h2>
+<div class="ref-table" style="overflow-x:auto">
+<table>
+<thead><tr><th>住宅の区分</th><th class="num">一般世帯</th><th class="num">子育て・若者夫婦世帯</th><th class="num">控除期間</th></tr></thead>
+<tbody>
+<tr><td>新築・買取再販／長期優良・低炭素</td><td class="num nw">4,500万円</td><td class="num nw">5,000万円</td><td class="num nw">13年</td></tr>
+<tr><td>新築・買取再販／ZEH水準省エネ</td><td class="num nw">3,500万円</td><td class="num nw">4,500万円</td><td class="num nw">13年</td></tr>
+<tr><td>新築・買取再販／省エネ基準適合</td><td class="num nw">2,000万円</td><td class="num nw">3,000万円</td><td class="num nw">13年</td></tr>
+<tr><td>新築・買取再販／その他</td><td class="num nw" colspan="2">対象外</td><td class="num nw">—</td></tr>
+<tr><td>中古／長期優良・低炭素</td><td class="num nw">3,500万円</td><td class="num nw">4,500万円</td><td class="num nw">13年</td></tr>
+<tr><td>中古／ZEH水準省エネ</td><td class="num nw">3,500万円</td><td class="num nw">4,500万円</td><td class="num nw">13年</td></tr>
+<tr><td>中古／省エネ基準適合</td><td class="num nw">2,000万円</td><td class="num nw">3,000万円</td><td class="num nw">13年</td></tr>
+<tr><td>中古／その他</td><td class="num nw">2,000万円</td><td class="num nw">2,000万円（上乗せなし）</td><td class="num nw">10年</td></tr>
+</tbody>
+</table>
+</div>
+<p class="disclaimer">出典: 国税庁タックスアンサー<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1211-1.htm" target="_blank" rel="noopener">No.1211-1 住宅借入金等特別控除</a>・<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1211-3.htm" target="_blank" rel="noopener">No.1211-3 住宅借入金等特別控除の計算方法</a>、国土交通省「住宅ローン減税」。入居年や契約時期で限度額が変わる場合があるため、正確な内容は出典先でご確認ください。</p>
+</section>
+
+<section>
+<h2>手続きの流れ</h2>
+<p>入居した年は、会社員の方も確定申告をして控除を受けます。2年目以降は、金融機関から届く「住宅取得資金に係る借入金の年末残高等証明書」などを勤務先に提出すれば、年末調整で控除を受けられます。所得税から引ききれなかった分は、翌年度の住民税から自動で差し引かれます（別途の申告は不要です）。</p>
+<p>合計所得金額が2,000万円を超える年は、その年の控除を受けられません。繰り上げ返済で返済期間が10年未満になると、控除を受けられなくなる場合もあるので注意してください。</p>
+</section>
+
+ <div class="ad-slot">
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-2370765779014113"
+data-ad-slot="3021985784"
+data-ad-format="auto"
+data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+
+<section class="related-tools">
+<h2>あわせて使えるツール</h2>
+<ul>
+<li><a href="https://webtools-labs.com/nencho-kanpu-keisan/">年末調整 還付金シミュレーター</a><p>年末調整でいくら戻ってくるかの目安が分かります。</p></li>
+<li><a href="https://webtools-labs.com/furusato-nozei-keisan/">ふるさと納税 上限額シミュレーター</a><p>住宅ローン控除がある人の上限額への影響も解説しています。</p></li>
+<li><a href="https://webtools-labs.com/ideco-setsuzei-keisan/">iDeCo節税シミュレーター</a><p>iDeCoの掛金で所得税が下がると、住宅ローン控除を使いきれない場合があります。</p></li>
+<li><a href="https://webtools-labs.com/juminzei-keisan/">住民税計算ツール</a><p>翌年度の住民税がいくらになるかの目安が分かります。</p></li>
+</ul>
+</section>
+
+ <section>
+ <h2>よくある質問</h2>
+ <details class="faq-item">
+ <summary>住宅ローン控除はいくら戻ってきますか？</summary>
+ <p>年末のローン残高（借入限度額が上限）の0.7%が、その年の控除額です。たとえば残高3,000万円なら年21万円が目安です。ただし、実際に戻る額はその年の所得税額が上限で、引ききれない分は住民税から（所得税の課税総所得金額等の5%・最高97,500円まで）差し引かれます。所得税と住民税を合わせても引ききれない分は、その年で消えてしまいます。</p>
+ </details>
+ <details class="faq-item">
+ <summary>2026年（令和8年）に入居する場合の借入限度額は？</summary>
+ <p>新築・買取再販では、長期優良住宅・低炭素住宅が4,500万円（子育て世帯・若者夫婦世帯は5,000万円）、ZEH水準省エネ住宅が3,500万円（同4,500万円）、省エネ基準適合住宅が2,000万円（同3,000万円）で、いずれも13年間です。省エネ基準を満たさない新築は対象外です。中古住宅は、長期優良・低炭素とZEH水準が3,500万円（同4,500万円）、省エネ基準適合が2,000万円（同3,000万円）で13年間、その他の中古は2,000万円（上乗せなし）で10年間です。</p>
+ </details>
+ <details class="faq-item">
+ <summary>子育て世帯・若者夫婦世帯の上乗せとは何ですか？</summary>
+ <p>19歳未満の子どもがいる世帯、または夫婦のどちらかが40歳未満の世帯は、借入限度額が上乗せされます。ただし上乗せを使う場合は床面積50㎡以上が必要です（通常は40㎡以上）。</p>
+ </details>
+ <details class="faq-item">
+ <summary>年収がいくらまでなら住宅ローン控除を受けられますか？</summary>
+ <p>合計所得金額が2,000万円以下であることが要件です。給与収入だけなら、年収約2,150万円が目安になります。これを超える年は、その年の控除を受けられません。</p>
+ </details>
+ <details class="faq-item">
+ <summary>住宅ローン控除の手続きはどうすればいいですか？</summary>
+ <p>入居した年は、会社員でも確定申告が必要です。2年目以降は、年末調整で控除を受けられます（金融機関から届く年末残高証明書などを勤務先に提出します）。申告を忘れた場合は、5年以内なら還付申告で取り戻せることがあります。</p>
+ </details>
+ <details class="faq-item">
+ <summary>所得税から引ききれない分はどうなりますか？</summary>
+ <p>住民税から差し引かれます。ただし上限があり、所得税の課税総所得金額等の5%・最高97,500円までです。年収が低めで所得税額が小さい人や、借入額が大きい人は、控除額の一部を使いきれないことがあります。本ツールでは「引ききれない額」も表示しています。</p>
+ </details>
+ <details class="faq-item">
+ <summary>共働きで夫婦それぞれが借りている場合は？</summary>
+ <p>夫婦それぞれが借入者（連帯債務など）であれば、それぞれの年末残高と所得に応じて控除を受けられます。本ツールは1人分の計算なので、2人分を別々に計算して合計してください。</p>
+ </details>
+ </section>
+
+ <section class="contact-box">
+<h2>ご意見・追加してほしい機能</h2>
+<p class="lede" style="margin-bottom:0.9rem;">気づいたことや、あったら便利な機能があれば教えてください。</p>
+<form id="contactForm">
+<input type="email" id="contactEmail" placeholder="返信が必要な場合はメールアドレス（任意）">
+<textarea id="contactMessage" placeholder="ご意見・ご要望をどうぞ" required></textarea>
+<button type="submit" id="contactSubmit">送信する</button>
+<p class="contact-status" id="contactStatus"></p>
+</form>
+</section>
+ <footer class="site-footer">
+    <p>本ツールは2026年入居の住宅ローン控除（住宅借入金等特別控除）の目安を計算するものです。課税所得は令和8年分の給与所得控除・基礎控除・配偶者控除と、社会保険料の概算（年収の15%）で計算しています。実際の控除額・税額は、入居年、契約時期、ほかの控除との兼ね合いで変わります。正確な内容は国税庁・国土交通省・お住まいの市区町村でご確認ください。</p>
+    <p>あわせて使える：
+      <a href="https://webtools-labs.com/frima-tesuryo-hikaku/">フリマ手数料計算・比較ツール</a> ／
+      <a href="https://webtools-labs.com/frima-hasso-hikaku/">フリマ配送方法・送料比較ツール</a> ／
+      <a href="https://webtools-labs.com/frima-tedori-simulator/">フリマ手取りシミュレーター</a> ／
+      <a href="https://webtools-labs.com/yukyu-hiyou-keisan/">有給休暇 付与日数計算ツール</a> ／
+      <a href="https://webtools-labs.com/revolving-risoku-keisan/">リボ払い・分割払い 実質利息計算ツール</a> ／
+      <a href="https://webtools-labs.com/taishoku-yukyu-keisan/">退職時の有給消化シミュレーター</a> ／
+      <a href="https://webtools-labs.com/fuyou-no-kabe-keisan/">扶養の壁チェッカー</a> ／
+      <a href="https://webtools-labs.com/tedori-keisan/">手取り計算ツール</a> ／
+      <a href="https://webtools-labs.com/taishokukin-zei-keisan/">退職金の税金計算ツール</a> ／
+      <a href="https://webtools-labs.com/taishokugo-hoken-hikaku-keisan/">退職後の健康保険 比較シミュレーター</a> ／
+      <a href="https://webtools-labs.com/sankyu-ikuji-teate-keisan/">産休・育休手当金シミュレーター</a> ／
+      <a href="https://webtools-labs.com/zangyodai-keisan/">残業代計算ツール</a> ／
+      <a href="https://webtools-labs.com/shitsugyo-hoken-keisan/">失業保険（基本手当）シミュレーター</a> ／
+      <a href="https://webtools-labs.com/jikyu-nenshu-keisan/">時給から年収・月収を計算</a> ／
+      <a href="https://webtools-labs.com/yubin-kitte-keisan/">郵便物の切手代早見表</a> ／
+      <a href="https://webtools-labs.com/bonus-tedori-keisan/">賞与手取り計算ツール</a> ／
+      <a href="https://webtools-labs.com/shoubyou-teate-keisan/">傷病手当金計算ツール</a> ／
+      <a href="https://webtools-labs.com/juminzei-keisan/">住民税計算ツール</a> ／
+      <a href="https://webtools-labs.com/tsukin-teate-keisan/">通勤手当の非課税限度額計算ツール</a> ／
+      <a href="https://webtools-labs.com/tedori-gyakusan-keisan/">手取りから逆算する年収計算ツール</a> ／
+      <a href="https://webtools-labs.com/shakaihoken-uchiwake-keisan/">給与の社会保険料 内訳計算ツール</a> ／
+      <a href="https://webtools-labs.com/fukugyo-shinkoku-keisan/">副業の確定申告 要否チェッカー</a> ／
+      <a href="https://webtools-labs.com/nencho-kanpu-keisan/">年末調整 還付金シミュレーター</a> ／
+      <a href="https://webtools-labs.com/iryouhi-koujo-keisan/">医療費控除 計算ツール</a> ／
+      <a href="https://webtools-labs.com/frima-kakuteishinkoku-checker/">フリマの確定申告 要否チェッカー</a> ／
+      <a href="https://webtools-labs.com/ideco-setsuzei-keisan/">iDeCo（確定拠出年金）節税シミュレーター</a> ／
+      <a href="https://webtools-labs.com/tokutei-shinzoku-keisan/">特定親族特別控除 計算ツール</a> ／
+      <a href="https://webtools-labs.com/taishokubi-hikaku-keisan/">退職日シミュレーター（月末退職と前日退職の比較）</a> ／
+      <a href="https://webtools-labs.com/saitei-chingin-checker/">最低賃金チェッカー</a> ／
+      <a href="https://webtools-labs.com/furusato-nozei-keisan/">ふるさと納税 上限額シミュレーター</a> ／
+      <a href="https://webtools-labs.com/hokenryo-koujo-shinkokusho/">保険料控除申告書 計算ツール</a> ／
+      <a href="https://webtools-labs.com/haigusha-koujo-keisan/">配偶者控除 計算ツール</a> ／
+      <a href="https://webtools-labs.com/gensen-choshuhyo-checker/">源泉徴収票の見方・計算チェッカー</a>
+    </p>
+    <p>当サイトは広告を掲載する場合があります。</p>
+    <p><a href="https://webtools-labs.com/about/">運営者情報</a> ／ <a href="https://webtools-labs.com/privacy/">プライバシーポリシー</a> ／ <a href="https://webtools-labs.com/contact/">お問い合わせ</a></p>
+    </footer>
+    </div>
+<script>
+(function () {
+function yen(n) { return Math.round(n).toLocaleString('ja-JP') + '円';}
+function num(id) { return Math.max(0, Number(document.getElementById(id).value) || 0);}
+
+var CATS = {
+new_long: { limit: 45000000, kosodate: 50000000, years: 13},
+new_zeh: { limit: 35000000, kosodate: 45000000, years: 13},
+new_ene: { limit: 20000000, kosodate: 30000000, years: 13},
+new_other: { limit: 0, kosodate: 0, years: 0},
+used_long: { limit: 35000000, kosodate: 45000000, years: 13},
+used_zeh: { limit: 35000000, kosodate: 45000000, years: 13},
+used_ene: { limit: 20000000, kosodate: 30000000, years: 13},
+used_other:{ limit: 20000000, kosodate: 20000000, years: 10}
+};
+
+// 令和8年分の給与所得控除（ふるさと納税ツールの makeCalc('R8') と同じ）
+function salaryDeduction(income) {
+if (income <= 2200000) return 740000;
+if (income <= 3600000) return Math.round(income * 0.3 + 80000);
+if (income <= 6600000) return Math.round(income * 0.2 + 440000);
+if (income <= 8500000) return Math.round(income * 0.1 + 1100000);
+return 1950000;
+}
+function basicIT(total) {
+if (total <= 4890000) return 1040000;
+if (total <= 6550000) return 670000;
+if (total <= 23500000) return 620000;
+if (total <= 24000000) return 480000;
+if (total <= 24500000) return 320000;
+if (total <= 25000000) return 160000;
+return 0;
+}
+function spouseIT(total) { return total <= 9000000? 380000: total <= 9500000? 260000: total <= 10000000? 130000: 0;}
+// 所得税の速算表
+function incomeTax(t) {
+var brackets = [[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+for (var i = 0; i < brackets.length; i++) {
+if (t <= brackets[i][0]) return Math.max(0, t * brackets[i][1] - brackets[i][2]);
+}
+return 0;
+}
+
+var summaryCards = document.getElementById('summaryCards');
+var resultBody = document.getElementById('resultBody');
+
+function setShareLinks(text, url) {
+document.getElementById('shareX').href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent(url);
+document.getElementById('shareLine').href = 'https://line.me/R/msg/text/?' + encodeURIComponent(text + '\n' + url);
+document.getElementById('shareFb').href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url) + '&quote=' + encodeURIComponent(text);
+document.getElementById('shareHatena').href = 'https://b.hatena.ne.jp/entry/panel/?url=' + encodeURIComponent(url) + '&title=' + encodeURIComponent(text);
+}
+
+function render() {
+var income = num('income');
+var balance = num('balance');
+var cat = CATS[document.getElementById('category').value];
+var kosodate = document.getElementById('kosodate').checked;
+var limit = kosodate? cat.kosodate: cat.limit;
+
+var total = income > 0? Math.max(0, income - salaryDeduction(income)): 0;
+var social = Math.round(income * 0.15);
+var spouse = document.getElementById('spouse').checked? spouseIT(total): 0;
+var taxable = Math.floor(Math.max(0, total - social - basicIT(total) - spouse - num('other')) / 1000) * 1000;
+var tax = incomeTax(taxable);
+
+var credit = Math.floor(Math.min(balance, limit) * 0.007 / 100) * 100;
+var overIncome = total > 20000000;
+if (overIncome) credit = 0;
+var fromIT = Math.min(credit, tax);
+var remain = credit - fromIT;
+var cap = Math.min(97500, taxable * 0.05);
+var fromRT = Math.min(remain, cap);
+var leftover = remain - fromRT;
+var returned = fromIT + fromRT;
+
+if (limit === 0) {
+summaryCards.innerHTML = '<div class="summary-card"><div class="label">控除額</div><div class="value">対象外</div><div class="sub">2026年入居の新築で省エネ基準を満たさない住宅は、住宅ローン控除の対象になりません</div></div>';
+resultBody.innerHTML = '';
+setShareLinks('住宅ローン控除を計算してみました\n\n住宅ローン控除 計算ツール', 'https://webtools-labs.com/jutaku-loan-koujo-keisan/');
+return;
+}
+if (overIncome) {
+summaryCards.innerHTML = '<div class="summary-card"><div class="label">控除額</div><div class="value">0円</div><div class="sub">合計所得金額が2,000万円を超える年は、住宅ローン控除を受けられません</div></div>';
+} else {
+summaryCards.innerHTML =
+'<div class="summary-card"><div class="label">今年戻る額の目安</div><div class="value">約' + yen(returned) + '</div><div class="sub">所得税 ' + yen(fromIT) + '＋住民税 ' + yen(fromRT) + '</div></div>' +
+'<div class="summary-card"><div class="label">控除可能額（残高×0.7%）</div><div class="value">' + yen(credit) + '</div><div class="sub">借入限度額 ' + yen(limit) + '・' + cat.years + '年間</div></div>' +
+'<div class="summary-card"><div class="label">' + cat.years + '年間の最大総額の目安</div><div class="value">約' + yen(returned * cat.years) + '</div><div class="sub">今年と同じ額が続いた場合の上限。残高が減るため実際はこれより少なくなります</div></div>';
+}
+
+resultBody.innerHTML =
+'<tr><td>控除可能額（年末残高と借入限度額の小さい方×0.7%）</td><td class="num">' + yen(credit) + '</td></tr>' +
+'<tr><td>所得税額の目安（課税所得 ' + yen(taxable) + '）</td><td class="num">' + yen(tax) + '</td></tr>' +
+'<tr><td>所得税から差し引かれる額</td><td class="num">' + yen(fromIT) + '</td></tr>' +
+'<tr><td>住民税から差し引かれる額（上限 ' + yen(cap) + '）</td><td class="num">' + yen(fromRT) + '</td></tr>' +
+'<tr><td>引ききれない額（その年で消える分）</td><td class="num">' + yen(leftover) + '</td></tr>' +
+'<tr class="total"><td>今年戻る額の合計</td><td class="num">' + yen(returned) + '</td></tr>';
+
+setShareLinks('住宅ローン控除を計算したら、今年は約' + yen(returned) + '戻る見込みでした\n\n住宅ローン控除 計算ツール', 'https://webtools-labs.com/jutaku-loan-koujo-keisan/');
+}
+
+['income','balance','category','other','kosodate','spouse'].forEach(function (id) {
+var el = document.getElementById(id);
+el.addEventListener('input', render);
+el.addEventListener('change', render);
+});
+render();
+})();
+</script>
+<script>
+    (function () {
+    var WEB3FORMS_ACCESS_KEY = '4551c9fd-4327-4bd4-97e0-8b93d85fd077';
+    var contactForm = document.getElementById('contactForm');
+    var contactStatus = document.getElementById('contactStatus');
+    var contactSubmit = document.getElementById('contactSubmit');
+    contactForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    contactSubmit.disabled = true;
+    contactStatus.textContent = '送信中...';
+    contactStatus.className = 'contact-status';
+    fetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json'},
+    body: JSON.stringify({
+    access_key: WEB3FORMS_ACCESS_KEY,
+    subject: '住宅ローン控除 計算ツールへのお問い合わせ',
+    email: document.getElementById('contactEmail').value || 'noreply@example.com',
+    message: document.getElementById('contactMessage').value
+    })
+    }).then(function (res) { return res.json();}).then(function (data) {
+    contactSubmit.disabled = false;
+    if (data.success) {
+    contactStatus.textContent = '送信しました。ありがとうございます！';
+    contactStatus.className = 'contact-status ok';
+    contactForm.reset();
+    } else {
+    contactStatus.textContent = '送信に失敗しました。時間をおいて再度お試しください。';
+    contactStatus.className = 'contact-status err';
+    }
+    }).catch(function () {
+    contactSubmit.disabled = false;
+    contactStatus.textContent = '送信に失敗しました。時間をおいて再度お試しください。';
+    contactStatus.className = 'contact-status err';
+    });
+    });
+    })();
+    </script>
+    <script>
+    // A8広告のクリックをGA4に記録（どのページ・どの広告がクリックされたか）
+    document.addEventListener('click', function (e) {
+    var a = e.target.closest? e.target.closest('a[href*="px.a8.net"], a[href*="a.r10.to"]'): null;
+    if (!a || typeof gtag!== 'function') return;
+    var m = a.href.match(/a8mat=([^&]+)/);
+    gtag('event', 'pr_click', { ad_id: m? decodeURIComponent(m[1]): a.href.replace(/^https?:\/\//, ''), ad_text: a.textContent.trim().slice(0, 80)});
+    });
+    </script>
+    </body>
+    </html>
