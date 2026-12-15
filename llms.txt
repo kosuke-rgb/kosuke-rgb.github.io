@@ -65,6 +65,8 @@
 - [傷病手当金計算ツール](https://webtools-labs.com/shoubyou-teate-keisan/): 傷病手当金の日額・合計額の目安
 - [産休・育休手当金シミュレーター](https://webtools-labs.com/sankyu-ikuji-teate-keisan/): 出産手当金と育児休業給付金の目安
 
+- [住宅ローン控除 計算ツール](https://webtools-labs.com/jutaku-loan-koujo-keisan/): 年収と年末残高、住宅の区分から、住宅ローン控除で所得税・住民税からいくら戻るか、引ききれない分まで計算（2026年入居）
+
 ## フリマ・暮らし
 
 - [フリマ手数料計算・比較ツール](https://webtools-labs.com/frima-tesuryo-hikaku/): メルカリ・ラクマ・Yahoo!フリマの手取り比較
@@ -72,3 +74,4 @@
 - [フリマ手取りシミュレーター](https://webtools-labs.com/frima-tedori-simulator/): 手数料と送料を引いた手取り、出品価格の逆算
 - [リボ払い・分割払い 実質利息計算ツール](https://webtools-labs.com/revolving-risoku-keisan/): 完済までの期間と利息総額
 - [郵便物の切手代早見表](https://webtools-labs.com/yubin-kitte-keisan/): 重さ別の定形・定形外・レターパック料金
+- [引っ越し・一人暮らし初期費用 計算ツール](https://webtools-labs.com/hikkoshi-shoki-hiyou-keisan/): 敷金・礼金・仲介手数料・引っ越し代・家具家電まで、一人暮らしの初期費用の合計と内訳
