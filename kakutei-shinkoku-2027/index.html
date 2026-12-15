@@ -300,6 +300,28 @@ footer.site-footer a { color: var(--accent); }
   .ref-table tr.best td:first-child, .ref-table tr.total td:first-child, .ref-table tr.next td:first-child, .ref-table tr.highlight td:first-child { background: var(--best-bg, var(--bg)); }
 }
 </style>
+<style>
+.checklist-box { border: 2px solid var(--accent); border-radius: 12px; padding: 1.3rem 1.4rem; margin: 2.5rem 0; }
+.checklist-box h2 { margin: 0 0 0.4rem; }
+.checklist-box .cl-sub { font-size: 0.85rem; color: var(--muted); margin: 0 0 0.9rem; }
+.checklist-box ul.cl-items { list-style: none; margin: 0; padding: 0; }
+.checklist-box ul.cl-items li { border-top: 1px solid var(--line); padding: 0.65rem 0; }
+.checklist-box ul.cl-items li:first-child { border-top: none; }
+.checklist-box ul.cl-items label { display: flex; gap: 0.6rem; align-items: flex-start; cursor: pointer; line-height: 1.6; }
+.checklist-box ul.cl-items input { margin-top: 0.35rem; width: 1.1rem; height: 1.1rem; flex: none; accent-color: var(--accent); }
+.checklist-box ul.cl-items li.done span.cl-text { color: var(--muted); text-decoration: line-through; }
+.checklist-box .cl-link { display: inline-block; font-size: 0.82rem; margin: 0.15rem 0 0 1.7rem; color: var(--accent); }
+.checklist-box .cl-progress { font-weight: 700; color: var(--accent); margin: 0.2rem 0 0.8rem; }
+.checklist-box .cl-cal { margin: 1rem 0 0; padding-top: 0.9rem; border-top: 1px dashed var(--line); }
+.checklist-box .cl-cal h3 { font-size: 0.95rem; margin: 0 0 0.5rem; }
+.checklist-box .cl-cal li { list-style: none; margin: 0 0 0.55rem; font-size: 0.88rem; }
+.checklist-box .cl-cal ul { padding: 0; margin: 0; }
+.checklist-box .cl-btn { display: inline-block; font-size: 0.78rem; border: 1px solid var(--accent); color: var(--accent); background: transparent; border-radius: 6px; padding: 0.15rem 0.55rem; margin: 0.2rem 0.3rem 0 0; text-decoration: none; cursor: pointer; font-family: inherit; }
+.checklist-box .cl-btn:hover { background: var(--accent); color: #fff; }
+.checklist-box .cl-actions { margin: 1rem 0 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.checklist-box .cl-note { font-size: 0.78rem; color: var(--muted); margin: 0.7rem 0 0; }
+@media print { .checklist-box .cl-actions, .checklist-box .cl-cal .cl-btn { display: none; } }
+</style>
 </head>
 <body>
 <div class="page">
@@ -389,6 +411,39 @@ footer.site-footer a { color: var(--accent); }
     </div>
   </section>
 
+
+  <section class="checklist-box" id="junbi-checklist" data-key="kakutei-2027-junbi" data-title="確定申告2027 準備チェック表（無料）">
+    <h2>確定申告2027 準備チェック表（無料）</h2>
+    <p class="cl-sub">上の「準備するもの」のうち、自分に必要なものをそろえたらチェックしてください。チェックはこの端末に保存されるので、書類が届くたびに少しずつ進められます。当てはまらない項目もチェックしておくと、残りが分かりやすくなります。</p>
+    <p class="cl-progress"></p>
+    <ul class="cl-items">
+      <li><label><input type="checkbox" value="gensen"><span class="cl-text">給与（・年金）の源泉徴収票をそろえた（勤務先が複数なら全部）</span></label>
+        <a class="cl-link" href="https://webtools-labs.com/gensen-choshuhyo-checker/">→ 源泉徴収票の見方・計算チェッカー</a></li>
+      <li><label><input type="checkbox" value="iryou"><span class="cl-text">医療費の領収書・医療費通知を集めて、合計を出した</span></label>
+        <a class="cl-link" href="https://webtools-labs.com/iryouhi-koujo-keisan/">→ 医療費控除を計算する</a></li>
+      <li><label><input type="checkbox" value="furusato"><span class="cl-text">ふるさと納税の寄附金受領証明書をそろえた</span></label>
+        <a class="cl-link" href="https://webtools-labs.com/furusato-nozei-keisan/">→ ふるさと納税の上限額</a></li>
+      <li><label><input type="checkbox" value="fukugyo"><span class="cl-text">副業・フリマの売上と経費を集計した</span></label>
+        <a class="cl-link" href="https://webtools-labs.com/fukugyo-shinkoku-keisan/">→ 副業の確定申告 要否チェック</a></li>
+      <li><label><input type="checkbox" value="koujo"><span class="cl-text">年末調整で出していない控除証明書（保険料・国民年金など）をそろえた</span></label>
+        <a class="cl-link" href="https://webtools-labs.com/hokenryo-koujo-shinkokusho/">→ 保険料控除の計算</a></li>
+      <li><label><input type="checkbox" value="mynumber"><span class="cl-text">マイナンバーカード（または番号確認書類と本人確認書類）を用意した</span></label></li>
+      <li><label><input type="checkbox" value="koza"><span class="cl-text">還付金を受け取る本人名義の口座を確かめた</span></label></li>
+    </ul>
+    <div class="cl-cal">
+      <h3>締め切りをカレンダーに入れておく（3日前に通知）</h3>
+      <ul>
+        <li data-date="2027-02-16" data-title="確定申告の受付開始" data-url="https://webtools-labs.com/kakutei-shinkoku-2027/"><strong>2月16日（火）確定申告の受付開始（還付申告は1月から出せます）</strong><br><a class="cl-btn cl-gcal" href="#" target="_blank" rel="noopener">Googleカレンダーに登録</a><button type="button" class="cl-btn cl-ics">iPhone・Outlookに登録（.ics）</button></li>
+        <li data-date="2027-03-15" data-title="確定申告の締め切り" data-url="https://webtools-labs.com/kakutei-shinkoku-2027/"><strong>3月15日（月）確定申告の締め切り</strong><br><a class="cl-btn cl-gcal" href="#" target="_blank" rel="noopener">Googleカレンダーに登録</a><button type="button" class="cl-btn cl-ics">iPhone・Outlookに登録（.ics）</button></li>
+      </ul>
+    </div>
+    <div class="cl-actions">
+      <a class="cl-btn cl-line" href="#" target="_blank" rel="noopener">LINEで自分に送る（あとで開ける）</a>
+      <button type="button" class="cl-btn cl-print">印刷する</button>
+      <button type="button" class="cl-btn cl-reset">チェックを全部外す</button>
+    </div>
+    <p class="cl-note">チェックした内容は、この端末のブラウザにだけ保存されます（サーバーには送られません）。同じ端末でこのページを開けば、続きから使えます。</p>
+  </section>
   <section>
     <h2>確定申告書の出し方</h2>
     <ul>
@@ -528,6 +583,80 @@ document.addEventListener('click', function (e) {
   var m = a.href.match(/a8mat=([^&]+)/);
   gtag('event', 'pr_click', { ad_id: m ? decodeURIComponent(m[1]) : a.href.replace(/^https?:\/\//, ''), ad_text: a.textContent.trim().slice(0, 80) });
 });
+</script>
+<script>
+// 無料チェック表: チェックはこの端末のブラウザに保存（次に開いたときも残る）。締め切りはカレンダーに登録できる
+(function () {
+  var boxes = document.querySelectorAll('.checklist-box[data-key]');
+  Array.prototype.forEach.call(boxes, function (box) {
+    var key = 'wtl-checklist-' + box.getAttribute('data-key');
+    var state = {};
+    try { state = JSON.parse(localStorage.getItem(key) || '{}') || {}; } catch (e) { state = {}; }
+    var inputs = box.querySelectorAll('ul.cl-items input[type=checkbox]');
+    var prog = box.querySelector('.cl-progress');
+    function update() {
+      var done = 0;
+      Array.prototype.forEach.call(inputs, function (i) {
+        i.closest('li').classList.toggle('done', i.checked);
+        if (i.checked) done++;
+      });
+      if (prog) prog.textContent = done === inputs.length ? 'すべて完了しました（' + done + '/' + inputs.length + '）' : '完了 ' + done + '/' + inputs.length;
+    }
+    Array.prototype.forEach.call(inputs, function (i) {
+      i.checked = !!state[i.value];
+      i.addEventListener('change', function () {
+        state[i.value] = i.checked;
+        try { localStorage.setItem(key, JSON.stringify(state)); } catch (e) {}
+        update();
+        if (i.checked && typeof gtag === 'function') gtag('event', 'checklist_check', { list: box.getAttribute('data-key'), item: i.value });
+      });
+    });
+    update();
+
+    // 締め切り: 過ぎたものは隠す。Googleカレンダーと、iPhoneなど向けの.icsファイル
+    var now = Date.now();
+    Array.prototype.forEach.call(box.querySelectorAll('.cl-cal li[data-date]'), function (li) {
+      var d = li.getAttribute('data-date');
+      if (new Date(d + 'T23:59:59+09:00').getTime() < now) { li.style.display = 'none'; return; }
+      var title = li.getAttribute('data-title');
+      var url = li.getAttribute('data-url');
+      var ymd = d.replace(/-/g, '');
+      var next = new Date(d + 'T12:00:00+09:00'); next.setDate(next.getDate() + 1);
+      var ymd2 = next.getFullYear() + ('0' + (next.getMonth() + 1)).slice(-2) + ('0' + next.getDate()).slice(-2);
+      var details = title + '\n確認・計算はこちら: ' + url;
+      var g = li.querySelector('a.cl-gcal');
+      g.href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(title) + '&dates=' + ymd + '/' + ymd2 + '&details=' + encodeURIComponent(details);
+      g.addEventListener('click', function () { if (typeof gtag === 'function') gtag('event', 'calendar_add', { list: box.getAttribute('data-key'), date: d, type: 'google' }); });
+      li.querySelector('button.cl-ics').addEventListener('click', function () {
+        var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//webtools-labs//checklist//JA', 'BEGIN:VEVENT',
+          'UID:' + ymd + '-' + box.getAttribute('data-key') + '@webtools-labs.com',
+          'DTSTAMP:' + new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, ''),
+          'DTSTART;VALUE=DATE:' + ymd, 'DTEND;VALUE=DATE:' + ymd2,
+          'SUMMARY:' + title, 'DESCRIPTION:' + details.replace(/\n/g, '\\n'), 'URL:' + url,
+          'BEGIN:VALARM', 'TRIGGER:-P3D', 'ACTION:DISPLAY', 'DESCRIPTION:' + title, 'END:VALARM',
+          'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
+        a.download = 'webtools-labs-' + ymd + '.ics';
+        document.body.appendChild(a); a.click(); a.remove();
+        if (typeof gtag === 'function') gtag('event', 'calendar_add', { list: box.getAttribute('data-key'), date: d, type: 'ics' });
+      });
+    });
+
+    var line = box.querySelector('a.cl-line');
+    if (line) {
+      line.href = 'https://line.me/R/msg/text/?' + encodeURIComponent(box.getAttribute('data-title') + '\n' + location.href.split('#')[0] + '#' + box.id);
+      line.addEventListener('click', function () { if (typeof gtag === 'function') gtag('event', 'checklist_line', { list: box.getAttribute('data-key') }); });
+    }
+    var pr = box.querySelector('button.cl-print');
+    if (pr) pr.addEventListener('click', function () { window.print(); });
+    var rs = box.querySelector('button.cl-reset');
+    if (rs) rs.addEventListener('click', function () {
+      state = {}; try { localStorage.removeItem(key); } catch (e) {}
+      Array.prototype.forEach.call(inputs, function (i) { i.checked = false; }); update();
+    });
+  });
+})();
 </script>
 </body>
 </html>
