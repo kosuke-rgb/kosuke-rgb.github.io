@@ -356,6 +356,7 @@ footer.site-footer a { color: var(--accent); }
     <p>当てはまるものにチェックを入れると、申告が必要かどうかと、使える計算ツールが表示されます。</p>
     <ul class="checklist">
       <li><label><input type="checkbox" value="side">会社員で、副業・フリマの転売などの所得（収入−経費）が20万円を超えた</label></li>
+      <li><label><input type="checkbox" value="jigyo">個人事業主・フリーランスとして仕事をしている（会社員ではない）</label></li>
       <li><label><input type="checkbox" value="medical">家族の分も合わせて、医療費を10万円以上払った</label></li>
       <li><label><input type="checkbox" value="furusato">ふるさと納税を6自治体以上にした、またはワンストップ特例を出していない</label></li>
       <li><label><input type="checkbox" value="housing">住宅ローンを組んで家を買った（住宅ローン控除の1年目）</label></li>
@@ -369,7 +370,7 @@ footer.site-footer a { color: var(--accent); }
 
   <div class="pr-box">
     <span class="pr-label">PR</span>
-    <p class="pr-lede">副業・フリーランスの収入や経費が多い人は、会計アプリを使うと、レシートや取引の記録から申告書を作るところまで進められます。スマホからe-Taxで提出できるものもあります。</p>
+    <p class="pr-lede" id="mfLede">副業・フリーランスの収入や経費が多い人は、会計アプリを使うと、レシートや取引の記録から申告書を作るところまで進められます。スマホからe-Taxで提出できるものもあります。</p>
     <div class="pr-banner pr-cta-wrap">
       <a href="https://px.a8.net/svt/ejp?a8mat=4BEET1+BN5876+4JGQ+BX3J6" rel="nofollow" class="pr-cta">自動化でカンタンに書類作成 マネーフォワード クラウド確定申告</a>
       <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BEET1+BN5876+4JGQ+BX3J6" alt="">
@@ -557,6 +558,7 @@ footer.site-footer a { color: var(--accent); }
 (function () {
   var ITEMS = [
     { key: 'side', need: '必要', text: '会社員で給与以外の所得が20万円を超えると、確定申告が必要です。', link: 'https://webtools-labs.com/fukugyo-shinkoku-keisan/', tool: '副業の確定申告 要否チェッカー' },
+    { key: 'jigyo', need: '必要', text: '事業所得などの合計が、基礎控除などの所得控除の合計を超える人は確定申告が必要です。青色申告の承認を受けていれば、期限内の申告で最大65万円の青色申告特別控除が使えます。', link: 'https://webtools-labs.com/fukugyo-shinkoku-keisan/#aoiro', tool: '青色申告でいくら安くなるか計算する' },
     { key: 'medical', need: '得する', text: '医療費控除は年末調整では受けられません。10万円（所得200万円未満の人は所得の5%）を超えた分が控除され、税金が戻ります。', link: 'https://webtools-labs.com/iryouhi-koujo-keisan/', tool: '医療費控除 計算ツール' },
     { key: 'furusato', need: '必要', text: 'ワンストップ特例を使えないふるさと納税は、確定申告をしないと控除が受けられません。', link: 'https://webtools-labs.com/furusato-nozei-keisan/', tool: 'ふるさと納税 上限額シミュレーター' },
     { key: 'housing', need: '必要', text: '住宅ローン控除の1年目は確定申告が必要です。2年目以降は年末調整で受けられます。' },
@@ -576,6 +578,18 @@ footer.site-footer a { color: var(--accent); }
     out.innerHTML = '<p><strong>' + (needs ? '確定申告が必要です（2027年2月16日〜3月15日）' : '確定申告をすると税金が戻る可能性があります（2027年1月から提出できます）') + '</strong></p><ol>' + hit.map(function (x) {
       return '<li><strong>' + x.need + '</strong>: ' + x.text + (x.link ? ' → <a href="' + x.link + '">' + x.tool + '</a>' : '') + '</li>';
     }).join('') + '</ol>';
+    // 会計ソフトの枠: チェック内容に合わせて一言を変える
+    var mf = document.getElementById('mfLede');
+    if (mf) {
+      if (!mf.getAttribute('data-default')) mf.setAttribute('data-default', mf.innerHTML);
+      if (on.jigyo || on.side) {
+        mf.innerHTML = (on.jigyo ? '個人事業主・フリーランスの人は' : '副業の所得が20万円を超えた人は') + '、2027年3月15日までに売上と経費をまとめて申告書を作る必要があります。会計アプリなら、銀行やカードの明細を取り込んで帳簿をつけ、そのままe-Taxで提出できます（青色申告の65万円控除は、e-Taxでの提出が条件の1つです）。';
+      } else if (on.frima) {
+        mf.innerHTML = '転売やハンドメイドで利益が出ている人は、売上・仕入れ・送料などを記録しておくと申告がすぐ終わります。会計アプリなら、フリマの売上も帳簿にまとめられます。';
+      } else {
+        mf.innerHTML = '医療費控除やふるさと納税、出し忘れた控除だけの申告なら、国税庁の「確定申告書等作成コーナー」で無料で作れます。副業やフリーランスの収入もある人は、会計アプリを使うと売上と経費の集計から申告書づくりまでまとめて進められます。';
+      }
+    }
   }
   boxes.forEach(function (b) { b.addEventListener('change', render); });
   render();
