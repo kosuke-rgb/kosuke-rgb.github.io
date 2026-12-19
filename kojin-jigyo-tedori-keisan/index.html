@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>個人事業主の手取り・税金計算【令和8年分】売上と経費から所得税・住民税・国保・年金・事業税をまとめて計算</title>
+<meta name="description" content="売上と経費を入れるだけで、個人事業主・フリーランスの所得税・住民税・国民健康保険料・国民年金・個人事業税と、1年の手取りが分かる無料ツール。青色申告（65万円・55万円・10万円控除）と白色申告の差、東京23区・大阪市・横浜市・名古屋市・札幌市・福岡市の国保料率（令和8年度）に対応。事業所得200万〜1,000万円の早見表つき。">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://webtools-labs.com/kojin-jigyo-tedori-keisan/">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2370765779014113" crossorigin="anonymous"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NKK5TXCQEK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NKK5TXCQEK');
+</script>
+<script>
+(function () {
+  var fired = false;
+  function fireOnce() {
+    if (fired) return;
+    fired = true;
+    if (typeof gtag === 'function') gtag('event', 'tool_used', { tool_name: document.title });
+  }
+  document.addEventListener('input', fireOnce, true);
+  document.addEventListener('change', fireOnce, true);
+})();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230f766e'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='white' font-family='sans-serif'%3E%EF%BF%A5%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="webtools-labs">
+<meta property="og:title" content="個人事業主の手取り・税金計算【令和8年分】">
+<meta property="og:description" content="売上と経費から、所得税・住民税・国保・国民年金・個人事業税と1年の手取りが分かる無料ツール。青色申告と白色申告の差も計算。">
+<meta property="og:url" content="https://webtools-labs.com/kojin-jigyo-tedori-keisan/">
+<meta property="og:image" content="https://webtools-labs.com/og-image.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="個人事業主の手取り・税金計算【令和8年分】">
+<meta name="twitter:description" content="売上と経費から、所得税・住民税・国保・国民年金・個人事業税と1年の手取りが分かる無料ツール。">
+<meta name="twitter:image" content="https://webtools-labs.com/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"個人事業主の手取り・税金計算ツール","url":"https://webtools-labs.com/kojin-jigyo-tedori-keisan/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"description":"売上と経費を入れるだけで、個人事業主・フリーランスの所得税・住民税・国民健康保険料・国民年金・個人事業税と、1年の手取りが分かる無料ツール。青色申告（65万円・55万円・10万円控除）と白色申告の差、東京23区・大阪市・横浜市・名古屋市・札幌市・福岡市の国保料率（令和8年度）に対応。事業所得200万〜1,000万円の早見表つき。"}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "個人事業主の手取りは売上の何割くらいですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "経費を引いた事業所得に対して、東京23区・40歳未満・独身・青色申告65万円控除の場合、事業所得300万円で約77%（約232万円）、500万円で約74%（約370万円）、1,000万円で約66%（約657万円）が手元に残る目安です。国民健康保険料は住む市区町村で変わり、家族の人数でも増えます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "個人事業主が払う税金と保険料は何がありますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "所得税（＋復興特別所得税）、住民税、個人事業税の3つの税金と、国民健康保険料、国民年金保険料です。会社員と違って給料から天引きされないので、所得税は確定申告のあと3月15日までに、住民税と国民健康保険料は6月ごろから、個人事業税は8月と11月に、国民年金は毎月、自分で納めます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "個人事業税はいくらからかかりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "事業所得（青色申告特別控除を引く前の金額）から事業主控除290万円を引いた額に、業種ごとの税率（多くの業種は5%）をかけます。そのため事業所得が290万円以下なら、個人事業税はかかりません。ライターなど、法律で決められた業種（法定業種）にあたらない仕事にはかかりません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "青色申告と白色申告で手取りはどれくらい変わりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "青色申告の65万円控除を使うと、所得税・住民税に加えて国民健康保険料の計算のもとになる所得も65万円下がります。東京23区・40歳未満の場合、事業所得300万〜700万円で年15万〜26万円ほど手取りが増える目安です。青色申告には、その年の3月15日までに承認申請書を出す必要があります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "国民健康保険料が高すぎるときに減らす方法はありますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "保険料は前年の所得で決まるので、青色申告の控除や、経費をもれなく計上して所得を正しく下げることが基本です。所得が低い世帯は均等割が7割・5割・2割軽減され、本ツールの金額より安くなります。収入が急に減ったときは、市区町村の減免制度を使える場合もあります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "このツールの計算は、いつの年の分ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "所得税は令和8年分（2026年の所得。2027年2〜3月に申告）の基礎控除・税率、国民健康保険料は令和8年度の料率、国民年金は令和8年度の保険料（月17,920円）で計算しています。国保と住民税は本来、前年の所得で決まりますが、本ツールは同じ所得が続いた場合の1年分の目安として計算しています。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://webtools-labs.com/"},{"@type":"ListItem","position":2,"name":"個人事業主の手取り・税金計算ツール"}]}
+</script>
+<style>
+:root {
+  --bg: #ffffff;
+  --surface-2: #f7f7f7;
+  --ink: #1a1a1a;
+  --muted: #767676;
+  --line: #e3e3e3;
+  --accent: #0f766e;
+  --best-bg: #f0f8f6;
+  --warn-bg: #fff7ed;
+  --warn-ink: #9a5b00;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+.page { max-width: 720px; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+header.masthead { margin-bottom: 1.5rem; }
+h1 {
+  font-weight: 700;
+  font-size: clamp(1.4rem, 4.5vw, 1.7rem);
+  margin: 0 0 0.7rem;
+  letter-spacing: 0.01em;
+}
+p.lede { color: var(--muted); margin: 0; max-width: 60ch; font-size: 0.95rem; }
+.updated-note { display: block; margin-top: 0.9rem; font-size: 0.78rem; color: var(--muted); }
+
+.notice-box {
+  background: var(--warn-bg); color: var(--warn-ink); border-radius: 8px;
+  padding: 0.9rem 1.1rem; font-size: 0.85rem; margin-bottom: 2rem;
+}
+
+section { margin-bottom: 2.5rem; }
+h2 { font-size: 1.05rem; font-weight: 700; margin: 0 0 1rem; }
+
+.field-row { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem; }
+.field { flex: 1; min-width: 160px; }
+.field label { display: block; font-size: 0.83rem; color: var(--muted); margin-bottom: 0.35rem; }
+.field input[type="number"], .field select {
+  width: 100%; font-variant-numeric: tabular-nums; font-size: 1.05rem; font-family: inherit;
+  padding: 0.55rem 0.7rem; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--bg); color: var(--ink);
+}
+.field input:focus, .field select:focus { outline: none; border-color: var(--accent); }
+.field-hint { font-size: 0.76rem; color: var(--muted); margin-top: 0.3rem; }
+
+.check-row { display: flex; align-items: flex-start; gap: 0.5rem; margin-bottom: 1.25rem; font-size: 0.86rem; }
+.check-row input { margin-top: 0.2rem; }
+
+.summary-cards { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; }
+.summary-card {
+  flex: 1; min-width: 180px; background: var(--best-bg); border-radius: 10px;
+  padding: 1rem 1.2rem;
+}
+.summary-card.warn { background: var(--warn-bg); }
+.summary-card .label { font-size: 0.8rem; color: var(--muted); margin-bottom: 0.3rem; }
+.summary-card .value { font-size: 1.4rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.summary-card .sub { font-size: 0.78rem; color: var(--muted); margin-top: 0.2rem; }
+
+table.compare { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+table.compare th, table.compare td {
+  padding: 0.55rem 0.5rem; text-align: right; border-bottom: 1px solid var(--line); vertical-align: top;
+}
+table.compare th:first-child, table.compare td:first-child { text-align: left; }
+table.compare thead th { color: var(--muted); font-weight: 500; font-size: 0.78rem; }
+table.compare td.num { font-variant-numeric: tabular-nums; }
+tr.best td { font-weight: 700; }
+tr.best { background: var(--best-bg); }
+tr.na td { color: var(--muted); }
+
+.ref-table { overflow-x: auto; }
+.ref-table table { width: 100%; border-collapse: collapse; font-size: 0.86rem; min-width: 0; }
+.ref-table th, .ref-table td { padding: 0.5rem 0.5rem; border-bottom: 1px solid var(--line); text-align: left; }
+.ref-table td.num { font-variant-numeric: tabular-nums; text-align: right; }
+
+.disclaimer { font-size: 0.78rem; color: var(--muted); margin-top: 1rem; }
+
+.share-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.1rem; }
+.share-btn {
+  display: inline-flex; align-items: center; padding: 0.5rem 1rem; border-radius: 999px;
+  color: #fff; text-decoration: none; font-size: 0.82rem; font-weight: 700;
+}
+.share-btn:hover { opacity: 0.85; }
+.share-x { background: #000; }
+.share-line { background: #06c755; }
+.share-fb { background: #1877f2; }
+.share-hatena { background: #00a4de; }
+
+.ad-slot { margin: 2.5rem 0; text-align: center; min-height: 100px; }
+
+.pr-box {
+  border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px;
+  padding: 1.2rem 1.3rem; margin: 2.5rem 0; background: var(--best-bg);
+}
+.pr-box .pr-label {
+  display: inline-flex; align-items: center; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em;
+  color: #fff; background: var(--accent); border-radius: 999px;
+  padding: 0.2rem 0.7rem; margin-bottom: 0.8rem;
+}
+.pr-box p.pr-lede { color: var(--ink); font-size: 0.92rem; margin: 0 0 1rem; max-width: none; line-height: 1.7; }
+.pr-box .pr-banner { text-align: center; }
+.pr-box .pr-banner img { max-width: 100%; height: auto; }  /* 広告バナー（幅320px）がスマホで画面からはみ出さないように */
+
+.contact-box textarea {
+  width: 100%; min-height: 6rem; font-family: inherit; font-size: 0.92rem;
+  padding: 0.7rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink);
+  resize: vertical; margin-bottom: 0.6rem;
+}
+.contact-box input[type="email"] {
+  width: 100%; font-family: inherit; font-size: 0.92rem;
+  padding: 0.6rem 0.7rem; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--ink);
+  margin-bottom: 0.6rem;
+}
+.contact-box textarea:focus, .contact-box input:focus { outline: none; border-color: var(--accent); }
+.contact-box button {
+  font-family: inherit; font-weight: 700; font-size: 0.9rem; padding: 0.6rem 1.4rem;
+  border: none; border-radius: 6px; background: var(--accent); color: #fff; cursor: pointer;
+}
+.contact-box button:disabled { opacity: 0.5; cursor: not-allowed; }
+.contact-status { font-size: 0.85rem; margin-top: 0.6rem; }
+.contact-status.ok { color: var(--accent); }
+.contact-status.err { color: #b91c1c; }
+
+footer.site-footer {
+  margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line);
+  font-size: 0.78rem; color: var(--muted);
+}
+footer.site-footer p { margin: 0 0 0.5rem; }
+footer.site-footer a { color: var(--accent); }
+
+.faq-item { border-bottom: 1px solid var(--line); padding: 0.9rem 0; }
+.faq-item:last-child { border-bottom: none; }
+.faq-item summary {
+  cursor: pointer; font-weight: 700; font-size: 0.92rem; list-style: none;
+  position: relative; padding-right: 1.6rem;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: '+'; position: absolute; right: 0; top: 0; color: var(--accent); font-weight: 700; font-size: 1.1rem;
+}
+.faq-item[open] summary::after { content: '−'; }
+.faq-item p { margin: 0.7rem 0 0; color: var(--muted); font-size: 0.88rem; }
+.breadcrumb { font-size: 0.78rem; color: var(--muted); margin-bottom: 1.1rem; }
+.breadcrumb a { color: var(--accent); text-decoration: none; }
+.breadcrumb a:hover { text-decoration: underline; }
+.pr-box .pr-cta {
+  display: inline-block; background: var(--accent); color: #fff; font-weight: 700;
+  font-size: 0.85rem; padding: 0.6rem 1.3rem; border-radius: 999px; text-decoration: none;
+}
+.pr-box .pr-cta-wrap { text-align: center; margin: 0.9rem 0 0; }
+.pr-box .pr-cta-wrap .pr-cta { font-size: 0.95rem; padding: 0.75rem 1.6rem; box-shadow: 0 2px 6px rgba(0,0,0,0.12); }
+.pr-box .pr-cta:hover { opacity: 0.85; }
+/* スマホで表が画面からはみ出さないように（2026-11-17） */
+@media (max-width: 600px) {
+  .ref-table table { font-size: 0.8rem; }
+  .ref-table th, .ref-table td { padding: 0.45rem 0.3rem; }
+  .ref-table th, .ref-table td:first-child { white-space: normal; }
+  .ref-table td.nw { white-space: nowrap; }
+  .ref-table th:first-child, .ref-table td:first-child { min-width: 5em; position: sticky; left: 0; z-index: 1; background: var(--bg); box-shadow: 1px 0 0 var(--line); }
+  .ref-table tr.best td:first-child, .ref-table tr.total td:first-child, .ref-table tr.next td:first-child, .ref-table tr.highlight td:first-child { background: var(--best-bg, var(--bg)); }
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <nav class="breadcrumb" aria-label="パンくずリスト"><a href="https://webtools-labs.com/">ホーム</a> / 個人事業主の手取り・税金計算ツール</nav>
+  <header class="masthead">
+    <h1>個人事業主の手取り・税金計算ツール【令和8年分】</h1>
+    <p class="lede">1年間の売上と経費を入れるだけで、個人事業主・フリーランスが払う所得税・住民税・国民健康保険料・国民年金・個人事業税と、手元に残るお金（手取り）の目安が分かります。青色申告にするといくら変わるかも比べられます。</p>
+    <span class="updated-note">最終確認日: 2026年12月19日（所得税は令和8年分の基礎控除・税率（国税庁 No.1199・No.2260）、青色申告特別控除は国税庁 No.2072、国保は各市の令和8年度料率、個人事業税は東京都主税局の案内にもとづく）</span>
+    <p class="ad-disclosure" style="font-size:0.75rem;opacity:0.7;margin:0.5rem 0 0;">※当サイトはアフィリエイト広告（PR）を利用しています。</p>
+  </header>
+
+  <section>
+    <h2>売上と経費を入力</h2>
+    <div class="field-row">
+      <div class="field">
+        <label for="uri">1年間の売上（円）</label>
+        <input type="number" id="uri" min="0" step="100000" value="5000000">
+      </div>
+      <div class="field">
+        <label for="keihi">1年間の経費（円）</label>
+        <input type="number" id="keihi" min="0" step="100000" value="1000000">
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="aoiro">申告のしかた</label>
+        <select id="aoiro">
+          <option value="650000">青色申告（65万円控除・e-Taxで提出）</option>
+          <option value="550000">青色申告（55万円控除・紙で提出）</option>
+          <option value="100000">青色申告（10万円控除・簡易な帳簿）</option>
+          <option value="0">白色申告</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="age">年齢</label>
+        <select id="age">
+          <option value="u40">20〜39歳</option>
+          <option value="o40">40〜59歳（介護保険料あり）</option>
+        </select>
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="city">住んでいる地域（国保の料率）</label>
+        <select id="city">
+          <option value="tokyo23">東京23区</option>
+          <option value="osaka">大阪市（大阪府内は同じ料率）</option>
+          <option value="yokohama">横浜市</option>
+          <option value="nagoya">名古屋市</option>
+          <option value="sapporo">札幌市</option>
+          <option value="fukuoka">福岡市</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="gyoshu">業種（個人事業税）</label>
+        <select id="gyoshu">
+          <option value="0.05">税率5%（物品販売・飲食・デザイン・コンサルタント・美容など多くの業種）</option>
+          <option value="0.04">税率4%（畜産業・水産業・薪炭製造業）</option>
+          <option value="0.03">税率3%（あんま・マッサージ・はり・きゅう・柔道整復など、装蹄師業）</option>
+          <option value="0">かからない（ライターなど、法定業種にあたらない仕事）</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="summary-cards" id="summaryCards"></div>
+    <div style="overflow-x:auto">
+      <table class="compare">
+        <thead><tr><th>項目</th><th class="num">年額</th><th class="num">月あたり</th></tr></thead>
+        <tbody id="resultBody"></tbody>
+      </table>
+    </div>
+    <p class="disclaimer">独身・扶養家族なし・ほかの所得や控除（iDeCo・小規模企業共済・生命保険料など）なしとして計算した目安です。国保と住民税は本来前年の所得で決まりますが、同じ所得が続いた場合の1年分として計算しています。国保の均等割の軽減（所得の低い世帯）、住民税の調整控除は考慮していません。正確な金額は、税務署・市区町村・都道府県税事務所にご確認ください。</p>
+    <div class="share-row" id="shareRow">
+      <a class="share-btn share-x" id="shareX" href="#" target="_blank" rel="noopener">𝕏でシェア</a>
+      <a class="share-btn share-line" id="shareLine" href="#" target="_blank" rel="noopener">LINEで送る</a>
+      <a class="share-btn share-fb" id="shareFb" href="#" target="_blank" rel="noopener">Facebookでシェア</a>
+      <a class="share-btn share-hatena" id="shareHatena" href="#" target="_blank" rel="noopener">はてブする</a>
+    </div>
+  </section>
+
+  <div class="pr-box" id="mfBox">
+    <span class="pr-label">PR</span>
+    <p class="pr-lede" id="mfLede">帳簿づけと確定申告書づくりは、会計ソフトを使うと、銀行口座やカードの明細を取り込んで自動で進められます。</p>
+    <div class="pr-banner pr-cta-wrap">
+      <a href="https://px.a8.net/svt/ejp?a8mat=4BEET1+BN5876+4JGQ+BX3J6" rel="nofollow" class="pr-cta">マネーフォワード クラウド確定申告に無料登録する</a>
+      <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BEET1+BN5876+4JGQ+BX3J6" alt="">
+    </div>
+  </div>
+
+  <section>
+    <h2>個人事業主が払う税金と保険料（5つ）</h2>
+    <div class="ref-table" style="overflow-x:auto">
+      <table>
+        <thead><tr><th>種類</th><th>計算のもと</th><th>払う時期</th></tr></thead>
+        <tbody>
+          <tr><td>所得税（＋復興特別所得税）</td><td>事業所得−青色申告特別控除−社会保険料−基礎控除などに、5〜45%の税率</td><td>確定申告のあと3月15日まで（振替納税なら4月下旬）</td></tr>
+          <tr><td>住民税</td><td>所得−社会保険料−基礎控除43万円などの10%＋均等割5,000円</td><td>6月・8月・10月・翌年1月の4回</td></tr>
+          <tr><td>個人事業税</td><td>事業所得（青色申告特別控除を引く前）−事業主控除290万円に、業種ごとの税率</td><td>8月と11月の2回</td></tr>
+          <tr><td>国民健康保険料</td><td>所得−43万円に料率をかけた所得割＋1人あたりの均等割など（市区町村ごとに違う）</td><td>6月ごろから年8〜10回（市区町村による）</td></tr>
+          <tr><td>国民年金保険料</td><td>定額 月17,920円（令和8年度）</td><td>毎月（前納すると少し安くなる）</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>会社員は税金と社会保険料が給料から天引きされますが、個人事業主は<strong>あとから自分で納めます</strong>。とくに開業2年目は、前年の所得にもとづく住民税と国保の請求が6月ごろからまとめて届くので、売上の2〜3割ほどを納税用に分けておくと安心です。</p>
+  </section>
+
+  <section id="hayami">
+    <h2>事業所得別 手取りの早見表（東京23区・20〜39歳・青色申告65万円控除）</h2>
+    <p>「事業所得」は売上から経費を引いた金額です。</p>
+    <div class="ref-table" style="overflow-x:auto">
+      <table>
+        <thead><tr><th>事業所得</th><th class="num">国保</th><th class="num">国民年金</th><th class="num">所得税</th><th class="num">住民税</th><th class="num">事業税</th><th class="num">手取り</th></tr></thead>
+        <tbody id="hayamiBody">
+          <tr><td class="nw">200万円</td><td class="num nw">164,409円</td><td class="num nw">215,040円</td><td class="num nw">0円</td><td class="num nw">59,000円</td><td class="num nw">0円</td><td class="num nw"><strong>1,561,551円</strong></td></tr>
+          <tr><td class="nw">300万円</td><td class="num nw">270,209円</td><td class="num nw">215,040円</td><td class="num nw">42,065円</td><td class="num nw">148,400円</td><td class="num nw">5,000円</td><td class="num nw"><strong>2,319,286円</strong></td></tr>
+          <tr><td class="nw">400万円</td><td class="num nw">376,009円</td><td class="num nw">215,040円</td><td class="num nw">87,704円</td><td class="num nw">237,800円</td><td class="num nw">55,000円</td><td class="num nw"><strong>3,028,447円</strong></td></tr>
+          <tr><td class="nw">500万円</td><td class="num nw">481,809円</td><td class="num nw">215,040円</td><td class="num nw">167,240円</td><td class="num nw">327,300円</td><td class="num nw">105,000円</td><td class="num nw"><strong>3,703,611円</strong></td></tr>
+          <tr><td class="nw">700万円</td><td class="num nw">693,409円</td><td class="num nw">215,040円</td><td class="num nw">537,761円</td><td class="num nw">506,100円</td><td class="num nw">205,000円</td><td class="num nw"><strong>4,842,690円</strong></td></tr>
+          <tr><td class="nw">1,000万円</td><td class="num nw">955,957円</td><td class="num nw">215,040円</td><td class="num nw">1,125,724円</td><td class="num nw">779,900円</td><td class="num nw">355,000円</td><td class="num nw"><strong>6,568,379円</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="disclaimer">事業税は税率5%の業種の場合。独身・扶養なし・ほかの控除なし。白色申告にすると、事業所得300万円で年約15.7万円、500万円で年約25.1万円、手取りが減ります（上の計算ツールで比べられます）。</p>
+  </section>
+
+  <section>
+    <h2>計算例: 売上500万円・経費100万円（事業所得400万円）の場合</h2>
+    <p>東京23区・20〜39歳・青色申告65万円控除・税率5%の業種で計算すると、次のようになります。</p>
+    <div class="ref-table" style="overflow-x:auto">
+      <table>
+        <tbody>
+          <tr><td>事業所得</td><td class="num nw">500万円−100万円＝400万円</td></tr>
+          <tr><td>所得（青色申告特別控除の後）</td><td class="num nw">400万円−65万円＝335万円</td></tr>
+          <tr><td>国民健康保険料</td><td class="num nw">約37.6万円</td></tr>
+          <tr><td>国民年金保険料</td><td class="num nw">215,040円</td></tr>
+          <tr><td>所得税（課税所得 約171.8万円×5%×1.021）</td><td class="num nw">約8.8万円</td></tr>
+          <tr><td>住民税</td><td class="num nw">約23.8万円</td></tr>
+          <tr><td>個人事業税（(400万円−290万円)×5%）</td><td class="num nw">5.5万円</td></tr>
+          <tr class="total"><td>手取り（事業所得−税金・保険料）</td><td class="num nw">約302.8万円（事業所得の約76%）</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>手取りを増やすためにできること</h2>
+    <ul>
+      <li><strong>青色申告にする</strong>: 65万円控除で、所得税・住民税・国保がまとめて下がります。始めるには、その年の3月15日まで（1月16日以後に開業した場合は開業から2か月以内）に「青色申告承認申請書」を出します。2027年分から始めるなら2027年3月15日までです。なお、令和9年分（2027年分）の申告からは青色申告特別控除の要件と控除額が変わると国税庁が案内しているので、最新の案内も確認してください。<a href="https://webtools-labs.com/fukugyo-shinkoku-keisan/#aoiro">→ 青色申告でいくら安くなるか計算する</a></li>
+      <li><strong>経費をもれなく計上する</strong>: 仕事用のパソコン・通信費・家賃の仕事で使う割合（家事按分）なども経費にできます。帳簿や領収書・明細は、決められた期間（最長7年間）保存しておく必要があります。</li>
+      <li><strong>iDeCo・小規模企業共済</strong>: 掛金の全額が所得から差し引かれ、所得税と住民税が下がります（国保の計算には影響しません）。<a href="https://webtools-labs.com/ideco-setsuzei-keisan/">→ iDeCoの節税額を計算する</a></li>
+      <li><strong>ふるさと納税</strong>: 自己負担2,000円でお礼の品を受け取れます。上限額は所得や控除で決まります。<a href="https://webtools-labs.com/furusato-nozei-keisan/">→ ふるさと納税の上限額を計算する</a></li>
+    </ul>
+  </section>
+
+  <div class="pr-box">
+    <span class="pr-label">PR</span>
+    <p class="pr-lede">青色申告の55万円・65万円控除には、複式簿記の帳簿と貸借対照表・損益計算書が必要です。会計ソフトなら、明細の取り込みから仕訳、決算書、e-Taxでの提出まで1つで進められるので、簿記に慣れていない人でも始めやすくなります。</p>
+    <div class="pr-banner pr-cta-wrap">
+      <a href="https://px.a8.net/svt/ejp?a8mat=4BEET1+BN5876+4JGQ+BX3J6" rel="nofollow" class="pr-cta">青色申告の帳簿づけを会計ソフトで始める（マネーフォワード）</a>
+      <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BEET1+BN5876+4JGQ+BX3J6" alt="">
+    </div>
+  </div>
+
+  <div class="ad-slot">
+    <ins class="adsbygoogle"
+      style="display:block"
+      data-ad-client="ca-pub-2370765779014113"
+      data-ad-slot="3021985784"
+      data-ad-format="auto"
+      data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <section class="related-tools">
+    <h2>確定申告に使えるツール・記事（令和8年分）</h2>
+    <ul>
+      <li>
+        <a href="https://webtools-labs.com/fukugyo-shinkoku-keisan/">副業の確定申告 要否チェッカー</a>
+        <p>会社員の副業が20万円ルールにあたるかと、青色申告でいくら安くなるかが分かります。</p>
+      </li>
+      <li>
+        <a href="https://webtools-labs.com/kakutei-shinkoku-2027/">確定申告2027（令和8年分）の期限と必要な人まとめ</a>
+        <p>2027年2月16日〜3月15日の申告スケジュールと、準備チェック表。</p>
+      </li>
+      <li>
+        <a href="https://webtools-labs.com/frima-kakuteishinkoku-checker/">フリマの確定申告 要否チェッカー</a>
+        <p>メルカリなどの転売・ハンドメイドの売上が申告の対象になるか分かります。</p>
+      </li>
+      <li>
+        <a href="https://webtools-labs.com/iryouhi-koujo-keisan/">医療費控除 計算ツール</a>
+        <p>確定申告で医療費控除を受けると、いくら戻るかが分かります。</p>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>よくある質問</h2>
+    <details class="faq-item">
+      <summary>個人事業主の手取りは売上の何割くらいですか？</summary>
+      <p>経費を引いた事業所得に対して、東京23区・40歳未満・独身・青色申告65万円控除の場合、事業所得300万円で約77%（約232万円）、500万円で約74%（約370万円）、1,000万円で約66%（約657万円）が手元に残る目安です。国民健康保険料は住む市区町村で変わり、家族の人数でも増えます。</p>
+    </details>
+    <details class="faq-item">
+      <summary>個人事業主が払う税金と保険料は何がありますか？</summary>
+      <p>所得税（＋復興特別所得税）、住民税、個人事業税の3つの税金と、国民健康保険料、国民年金保険料です。会社員と違って給料から天引きされないので、所得税は確定申告のあと3月15日までに、住民税と国民健康保険料は6月ごろから、個人事業税は8月と11月に、国民年金は毎月、自分で納めます。</p>
+    </details>
+    <details class="faq-item">
+      <summary>個人事業税はいくらからかかりますか？</summary>
+      <p>事業所得（青色申告特別控除を引く前の金額）から事業主控除290万円を引いた額に、業種ごとの税率（多くの業種は5%）をかけます。そのため事業所得が290万円以下なら、個人事業税はかかりません。ライターなど、法律で決められた業種（法定業種）にあたらない仕事にはかかりません。</p>
+    </details>
+    <details class="faq-item">
+      <summary>青色申告と白色申告で手取りはどれくらい変わりますか？</summary>
+      <p>青色申告の65万円控除を使うと、所得税・住民税に加えて国民健康保険料の計算のもとになる所得も65万円下がります。東京23区・40歳未満の場合、事業所得300万〜700万円で年15万〜26万円ほど手取りが増える目安です。青色申告には、その年の3月15日までに承認申請書を出す必要があります。</p>
+    </details>
+    <details class="faq-item">
+      <summary>国民健康保険料が高すぎるときに減らす方法はありますか？</summary>
+      <p>保険料は前年の所得で決まるので、青色申告の控除や、経費をもれなく計上して所得を正しく下げることが基本です。所得が低い世帯は均等割が7割・5割・2割軽減され、本ツールの金額より安くなります。収入が急に減ったときは、市区町村の減免制度を使える場合もあります。</p>
+    </details>
+    <details class="faq-item">
+      <summary>このツールの計算は、いつの年の分ですか？</summary>
+      <p>所得税は令和8年分（2026年の所得。2027年2〜3月に申告）の基礎控除・税率、国民健康保険料は令和8年度の料率、国民年金は令和8年度の保険料（月17,920円）で計算しています。国保と住民税は本来、前年の所得で決まりますが、本ツールは同じ所得が続いた場合の1年分の目安として計算しています。</p>
+    </details>
+  </section>
+
+  <div class="admax-slot" style="margin:2.5rem 0;text-align:center;">
+    <!-- admax -->
+    <script src="https://adm.shinobi.jp/s/0598278f88965e38c4cda5fa66ad9d18"></script>
+    <!-- admax -->
+  </div>
+
+  <footer class="site-footer">
+    <p>本ツールは一般的な個人事業主（独身・扶養なし）を想定した概算であり、税務上のアドバイスではありません。正確な税額・保険料は、税務署・市区町村・都道府県税事務所、または税理士にご確認ください。</p>
+    <p>あわせて使える：
+      <a href="https://webtools-labs.com/frima-tesuryo-hikaku/">フリマ手数料計算・比較ツール</a> ／
+      <a href="https://webtools-labs.com/frima-hasso-hikaku/">フリマ配送方法・送料比較ツール</a> ／
+      <a href="https://webtools-labs.com/frima-tedori-simulator/">フリマ手取りシミュレーター</a> ／
+      <a href="https://webtools-labs.com/yukyu-hiyou-keisan/">有給休暇 付与日数計算ツール</a> ／
+      <a href="https://webtools-labs.com/revolving-risoku-keisan/">リボ払い・分割払い 実質利息計算ツール</a> ／
+      <a href="https://webtools-labs.com/taishoku-yukyu-keisan/">退職時の有給消化シミュレーター</a> ／
+      <a href="https://webtools-labs.com/fuyou-no-kabe-keisan/">扶養の壁チェッカー</a> ／
+      <a href="https://webtools-labs.com/tedori-keisan/">手取り計算ツール</a> ／
+      <a href="https://webtools-labs.com/taishokukin-zei-keisan/">退職金の税金計算ツール</a> ／
+      <a href="https://webtools-labs.com/taishokugo-hoken-hikaku-keisan/">退職後の健康保険 比較シミュレーター</a> ／
+      <a href="https://webtools-labs.com/sankyu-ikuji-teate-keisan/">産休・育休手当金シミュレーター</a> ／
+      <a href="https://webtools-labs.com/zangyodai-keisan/">残業代計算ツール</a> ／
+      <a href="https://webtools-labs.com/shitsugyo-hoken-keisan/">失業保険（基本手当）シミュレーター</a> ／
+      <a href="https://webtools-labs.com/jikyu-nenshu-keisan/">時給から年収・月収を計算</a> ／
+      <a href="https://webtools-labs.com/yubin-kitte-keisan/">郵便物の切手代早見表</a> ／
+      <a href="https://webtools-labs.com/bonus-tedori-keisan/">賞与手取り計算ツール</a> ／
+      <a href="https://webtools-labs.com/shoubyou-teate-keisan/">傷病手当金計算ツール</a> ／
+      <a href="https://webtools-labs.com/juminzei-keisan/">住民税計算ツール</a> ／
+      <a href="https://webtools-labs.com/tsukin-teate-keisan/">通勤手当の非課税限度額計算ツール</a> ／
+      <a href="https://webtools-labs.com/tedori-gyakusan-keisan/">手取りから逆算する年収計算ツール</a> ／
+      <a href="https://webtools-labs.com/shakaihoken-uchiwake-keisan/">給与の社会保険料 内訳計算ツール</a> ／
+      <a href="https://webtools-labs.com/nencho-kanpu-keisan/">年末調整 還付金シミュレーター</a> ／
+      <a href="https://webtools-labs.com/iryouhi-koujo-keisan/">医療費控除 計算ツール</a> ／
+      <a href="https://webtools-labs.com/saitei-chingin-checker/">最低賃金チェッカー</a> ／
+      <a href="https://webtools-labs.com/frima-kakuteishinkoku-checker/">フリマの確定申告 要否チェッカー</a> ／
+      <a href="https://webtools-labs.com/ideco-setsuzei-keisan/">iDeCo（確定拠出年金）節税シミュレーター</a> ／
+      <a href="https://webtools-labs.com/tokutei-shinzoku-keisan/">特定親族特別控除 計算ツール</a> ／
+      <a href="https://webtools-labs.com/taishokubi-hikaku-keisan/">退職日シミュレーター（月末退職と前日退職の比較）</a> ／
+      <a href="https://webtools-labs.com/seimei-hoken-koujo-keisan/">生命保険料控除 計算ツール</a> ／
+      <a href="https://webtools-labs.com/furusato-nozei-keisan/">ふるさと納税 上限額シミュレーター</a> ／
+      <a href="https://webtools-labs.com/hokenryo-koujo-shinkokusho/">保険料控除申告書 計算ツール</a> ／
+      <a href="https://webtools-labs.com/haigusha-koujo-keisan/">配偶者控除 計算ツール</a> ／
+      <a href="https://webtools-labs.com/gensen-choshuhyo-checker/">源泉徴収票の見方・計算チェッカー</a> ／
+      <a href="https://webtools-labs.com/fukugyo-shinkoku-keisan/">副業の確定申告 要否チェッカー</a>
+    </p>
+    <p>当サイトは広告を掲載する場合があります。</p>
+    <p><a href="https://webtools-labs.com/about/">運営者情報</a> ／ <a href="https://webtools-labs.com/privacy/">プライバシーポリシー</a> ／ <a href="https://webtools-labs.com/contact/">お問い合わせ</a></p>
+  </footer>
+</div>
+
+<script>
+// 個人事業主の手取り計算（令和8年分の所得税・令和8年度の国保料率・令和8年度の国民年金。ページとnodeの両方で使う）
+var KOJIN = (function () {
+  // 令和8年度の国保料率（taishokugo-hoken-hikaku-keisan と同じ。2026-10-11 各市の公式ページで確認）[所得割率, 均等割(1人), 平等割(1世帯), 賦課限度額]
+  var CITY_RATES = {
+    tokyo23:  { name: '東京23区', iryo: [0.0751, 47600, 0, 670000], shien: [0.0280, 17600, 0, 260000], kaigo: [0.0243, 17800, 0, 170000], kodomo: [0.0027, 1873, 0, 30000] },
+    osaka:    { name: '大阪市', iryo: [0.0950, 34990, 33908, 660000], shien: [0.0306, 11191, 10845, 260000], kaigo: [0.0260, 18682, 0, 170000], kodomo: [0.0028, 1841, 0, 30000] },
+    yokohama: { name: '横浜市', iryo: [0.0833, 40870, 0, 670000], shien: [0.0262, 13380, 0, 260000], kaigo: [0.0284, 16200, 0, 170000], kodomo: [0.0034, 1770, 0, 30000] },
+    nagoya:   { name: '名古屋市', iryo: [0.0883, 50591, 0, 670000], shien: [0.0258, 15784, 0, 260000], kaigo: [0.0234, 16120, 0, 170000], kodomo: [0.0026, 1863, 0, 30000] },
+    sapporo:  { name: '札幌市', iryo: [0.0861, 20550, 32540, 670000], shien: [0.0256, 6330, 10010, 260000], kaigo: [0.0233, 6020, 7550, 170000], kodomo: [0.0029, 1100, 1000, 30000] },
+    fukuoka:  { name: '福岡市', iryo: [0.0558, 19807, 18664, 670000], shien: [0.0314, 10441, 9838, 260000], kaigo: [0.0261, 10160, 7751, 170000], kodomo: [0.0028, 1039, 911, 30000] }
+  };
+  var NENKIN_MONTH = 17920; // 国民年金保険料 令和8年度（月額）
+
+  // 所得税の基礎控除（令和8年分。tedori-keisan と同じ）
+  function basicDeduction(income) {
+    if (income <= 4890000) return 1040000;
+    if (income <= 6550000) return 670000;
+    if (income <= 23500000) return 620000;
+    if (income <= 24000000) return 480000;
+    if (income <= 24500000) return 320000;
+    if (income <= 25000000) return 160000;
+    return 0;
+  }
+  function incomeTax(t) {
+    t = Math.max(0, Math.floor(t / 1000) * 1000);
+    var b;
+    if (t <= 1950000) b = t * 0.05;
+    else if (t <= 3300000) b = t * 0.10 - 97500;
+    else if (t <= 6950000) b = t * 0.20 - 427500;
+    else if (t <= 9000000) b = t * 0.23 - 636000;
+    else if (t <= 18000000) b = t * 0.33 - 1536000;
+    else if (t <= 40000000) b = t * 0.40 - 2796000;
+    else b = t * 0.45 - 4796000;
+    return Math.round(Math.max(0, b) * 1.021);
+  }
+  function part(row, base, persons) {
+    return Math.min(base * row[0] + row[1] * persons + row[2], row[3]);
+  }
+  function kokuho(shotoku, age40, city) {
+    var c = CITY_RATES[city] || CITY_RATES.tokyo23;
+    var base = Math.max(0, shotoku - 430000);
+    var total = Math.round(part(c.iryo, base, 1)) + Math.round(part(c.shien, base, 1)) + Math.round(part(c.kodomo, base, 1)) + (age40 ? Math.round(part(c.kaigo, base, 1)) : 0);
+    return total;
+  }
+
+  // uri: 売上, keihi: 経費, aoiro: 青色申告特別控除の上限(650000/550000/100000/0), age40: 40〜59歳, city, jigyozeiRate: 0.05/0.04/0.03/0
+  function calc(uri, keihi, aoiro, age40, city, jigyozeiRate) {
+    var jigyo = Math.max(0, uri - keihi);
+    var aoiroD = Math.min(aoiro, jigyo);
+    var shotoku = jigyo - aoiroD;
+    var kh = kokuho(shotoku, age40, city);
+    var nk = NENKIN_MONTH * 12;
+    var shaho = kh + nk;
+    var itax = incomeTax(shotoku - shaho - basicDeduction(shotoku));
+    var rtax = shotoku <= 450000 ? 0 : Math.round(Math.max(0, Math.floor((shotoku - shaho - 430000) / 1000) * 1000) * 0.10) + 5000;
+    var jtax = Math.round(Math.max(0, jigyo - 2900000) * jigyozeiRate); // 事業税は青色申告特別控除を引かない・社会保険料も引かない
+    var total = kh + nk + itax + rtax + jtax;
+    return { uri: uri, keihi: keihi, jigyo: jigyo, aoiroD: aoiroD, shotoku: shotoku, kokuho: kh, nenkin: nk, itax: itax, rtax: rtax, jtax: jtax, total: total, tedori: jigyo - total };
+  }
+  return { calc: calc, CITY_RATES: CITY_RATES, NENKIN_MONTH: NENKIN_MONTH };
+})();
+
+(function () {
+  function yen(n) { return Math.round(n).toLocaleString('ja-JP') + '円'; }
+  var el = {};
+  ['uri', 'keihi', 'aoiro', 'age', 'city', 'gyoshu', 'summaryCards', 'resultBody', 'mfLede', 'shareX', 'shareLine', 'shareFb', 'shareHatena'].forEach(function (id) { el[id] = document.getElementById(id); });
+  function setShareLinks(text, url) {
+    el.shareX.href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent(url);
+    el.shareLine.href = 'https://line.me/R/msg/text/?' + encodeURIComponent(text + '\n' + url);
+    el.shareFb.href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url) + '&quote=' + encodeURIComponent(text);
+    el.shareHatena.href = 'https://b.hatena.ne.jp/entry/panel/?url=' + encodeURIComponent(url) + '&title=' + encodeURIComponent(text);
+  }
+  function render() {
+    var uri = Math.max(0, Number(el.uri.value) || 0);
+    var keihi = Math.max(0, Number(el.keihi.value) || 0);
+    var aoiro = Number(el.aoiro.value);
+    var age40 = el.age.value === 'o40';
+    var city = el.city.value;
+    var rate = Number(el.gyoshu.value);
+    var r = KOJIN.calc(uri, keihi, aoiro, age40, city, rate);
+    var best = KOJIN.calc(uri, keihi, 650000, age40, city, rate);
+    var white = KOJIN.calc(uri, keihi, 0, age40, city, rate);
+    var pct = r.jigyo > 0 ? Math.round(r.tedori / r.jigyo * 1000) / 10 : 0;
+    el.summaryCards.innerHTML =
+      '<div class="summary-card"><div class="label">1年の手取り</div><div class="value">' + yen(r.tedori) + '</div><div class="sub">月あたり 約' + yen(r.tedori / 12) + '</div></div>' +
+      '<div class="summary-card"><div class="label">税金・保険料の合計</div><div class="value">' + yen(r.total) + '</div><div class="sub">事業所得の' + (r.jigyo > 0 ? Math.round(r.total / r.jigyo * 1000) / 10 : 0) + '%</div></div>' +
+      '<div class="summary-card"><div class="label">事業所得（売上−経費）</div><div class="value">' + yen(r.jigyo) + '</div><div class="sub">手取りは' + pct + '%</div></div>';
+    var rows = [
+      ['事業所得（売上−経費）', r.jigyo, ''],
+      ['青色申告特別控除', -r.aoiroD, ''],
+      ['国民健康保険料（' + KOJIN.CITY_RATES[city].name + '・令和8年度）', r.kokuho, 'pay'],
+      ['国民年金保険料（月17,920円）', r.nenkin, 'pay'],
+      ['所得税（復興特別所得税を含む）', r.itax, 'pay'],
+      ['住民税', r.rtax, 'pay'],
+      ['個人事業税', r.jtax, 'pay']
+    ];
+    el.resultBody.innerHTML = rows.map(function (x) {
+      var v = x[1];
+      var t = x[2] === 'pay' ? '−' + yen(v) : (v < 0 ? '（−' + yen(-v) + '）' : yen(v));
+      var m = x[2] === 'pay' ? '−' + yen(v / 12) : '';
+      return '<tr><td>' + x[0] + '</td><td class="num">' + t + '</td><td class="num">' + m + '</td></tr>';
+    }).join('') + '<tr class="total"><td>手取り</td><td class="num">' + yen(r.tedori) + '</td><td class="num">' + yen(r.tedori / 12) + '</td></tr>';
+
+    // 結果に連動した会計ソフト枠の一言
+    var diff = best.tedori - r.tedori;
+    var diffW = best.tedori - white.tedori;
+    if (r.jigyo <= 0) {
+      el.mfLede.innerHTML = '帳簿づけと確定申告書づくりは、会計ソフトを使うと、銀行口座やカードの明細を取り込んで自動で進められます。';
+    } else if (aoiro < 650000 && diff > 0) {
+      el.mfLede.innerHTML = '今の申告のしかたから<strong>青色申告65万円控除（e-Taxで提出）</strong>にすると、手取りが<strong>年に約' + yen(diff) + '</strong>増える計算です。65万円控除には複式簿記の帳簿とe-Taxでの提出が必要ですが、会計ソフトなら明細の取り込みから決算書・e-Taxでの提出までまとめて進められます。';
+    } else {
+      el.mfLede.innerHTML = '青色申告65万円控除で、白色申告より手取りが<strong>年に約' + yen(diffW) + '</strong>多くなっています。この控除を続けるには、複式簿記の帳簿と期限内のe-Tax提出が必要です。会計ソフトなら、明細の取り込みから決算書づくりまで自動で進められます。';
+    }
+    setShareLinks('個人事業主の手取りを計算したら、事業所得' + yen(r.jigyo) + 'で手取りは年' + yen(r.tedori) + '（' + pct + '%）でした\n\n個人事業主の手取り・税金計算ツール', 'https://webtools-labs.com/kojin-jigyo-tedori-keisan/');
+  }
+  ['uri', 'keihi'].forEach(function (id) { el[id].addEventListener('input', render); });
+  ['aoiro', 'age', 'city', 'gyoshu'].forEach(function (id) { el[id].addEventListener('change', render); });
+  render();
+})();
+</script>
+<script>
+// アフィリエイト広告（A8・楽天）のクリックをGA4に記録
+document.addEventListener('click', function (e) {
+  var a = e.target.closest ? e.target.closest('a[href*="px.a8.net"], a[href*="a.r10.to"]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  var m = a.href.match(/a8mat=([^&]+)/);
+  gtag('event', 'pr_click', { ad_id: m ? decodeURIComponent(m[1]) : a.href.replace(/^https?:\/\//, ''), ad_text: a.textContent.trim().slice(0, 80) });
+});
+</script>
+</body>
+</html>

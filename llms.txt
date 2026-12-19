@@ -65,6 +65,7 @@
 - [傷病手当金計算ツール](https://webtools-labs.com/shoubyou-teate-keisan/): 傷病手当金の日額・合計額の目安
 - [産休・育休手当金シミュレーター](https://webtools-labs.com/sankyu-ikuji-teate-keisan/): 出産手当金と育児休業給付金の目安
 
+- [個人事業主の手取り・税金計算ツール](https://webtools-labs.com/kojin-jigyo-tedori-keisan/): 売上と経費から、個人事業主・フリーランスの所得税・住民税・国民健康保険料・国民年金・個人事業税と1年の手取りを計算。青色申告と白色申告の差も（令和8年分）
 - [住宅ローン控除 計算ツール](https://webtools-labs.com/jutaku-loan-koujo-keisan/): 年収と年末残高、住宅の区分から、住宅ローン控除で所得税・住民税からいくら戻るか、引ききれない分まで計算（2026年入居）
 
 ## フリマ・暮らし
