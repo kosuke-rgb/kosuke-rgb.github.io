@@ -630,7 +630,7 @@ var KOJIN = (function () {
       '<div class="summary-card"><div class="label">事業所得（売上−経費）</div><div class="value">' + yen(r.jigyo) + '</div><div class="sub">手取りは' + pct + '%</div></div>';
     var rows = [
       ['事業所得（売上−経費）', r.jigyo, ''],
-      ['青色申告特別控除', -r.aoiroD, ''],
+      ['青色申告特別控除', r.aoiroD ? -r.aoiroD : 0, ''],
       ['国民健康保険料（' + KOJIN.CITY_RATES[city].name + '・令和8年度）', r.kokuho, 'pay'],
       ['国民年金保険料（月17,920円）', r.nenkin, 'pay'],
       ['所得税（復興特別所得税を含む）', r.itax, 'pay'],
